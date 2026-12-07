@@ -8,6 +8,7 @@ Allow: /
 Sitemap: https://novustudios.co.ke/sitemap.xml
 
 # Disallow admin and other sensitive areas
+Disallow: /thank-you.html
 Disallow: /admin/
 Disallow: /wp-admin/
 Disallow: /wp-includes/

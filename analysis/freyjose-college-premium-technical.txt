@@ -1,0 +1,109 @@
+forceFrameRate takes a positive int between 0 and 125, forcing frame rates higher than 125 fps is not supported
+change click focusin focusout input keydown keyup selectionchange
+focusout contextmenu dragend focusin keydown keyup mousedown mouseup selectionchange
+compositionend focusout keydown keypress keyup mousedown
+compositionstart focusout keydown keypress keyup mousedown
+compositionupdate focusout keydown keypress keyup mousedown
+beforetoggle cancel close invalid load scroll scrollend toggle
+m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526
+M21.801 10A10 10 0 1 1 17 3.335
+M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z
+M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4
+M14 13.12c0 2.38 0 6.38-1 8.88
+M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2
+M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z
+M6 12.5V16a6 3 0 0 0 12 0v-3.5
+M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z
+M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z
+m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7
+M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0
+M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719
+M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384
+M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z
+M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z
+M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z
+M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z
+M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z
+The accounting department at Freyjose is exceptional. The trainers don
+Learning ArchiCAD here changed my career trajectory. The hands-on sessions in the computer lab were exactly what I needed to land my first role.
+The beauty school at Freyjose is professional and modern. I started my own salon in Ngong immediately after my diploma thanks to their guidance.
+The flexibility of evening classes allowed me to advance my education while still maintaining my full-time job. Highly recommended for working professionals.
+Freyjose College provided me with the practical skills I needed to succeed. The instructors are supportive and the environment is very professional.
+The technical facilities are top-notch. I was able to master complex design software in a matter of months thanks to the individual attention from trainers.
+Master the language of business and financial management with our professional accreditation paths.
+Certificate/Diploma in Sales and Marketing
+Certificate/Diploma in Human Resource Management
+Future-proof your career with industry-leading technical skills and computer applications.
+Turn your creativity into a professional career with hands-on training in salon and nail technology.
+Applying is simple. You can use the
+found on this website to submit your details. Alternatively, visit our Ngong Town campus at The Praise Building, 1st Floor, where our staff will guide you through the manual registration process.
+What documents do I need for registration?
+To finalize your admission, you
+We have three main intakes per year: January, May, and September. However, for short-term computer packages and beauty certificates, we offer rolling admissions every month.
+What is the duration of your Diploma and Certificate courses?
+Certificate courses typically range from 6 to 12 months, while Diploma courses usually take 18 to 24 months, depending on the specific faculty and learning pace.
+Are your computer and beauty courses practical?
+Do you offer job placement or career guidance?
+t guarantee jobs, our trainers provide intensive career mentorship, CV writing workshops, and connect high-performing students with our network of industry partners in Business and ICT.
+Is there flexibility for working professionals?
+Is the college easily accessible by public transport?
+Yes, our campus is located right in Ngong Town at The Praise Building, which is just a short walk from the main stage and easily accessible from all surrounding areas.
+max-w-7xl mx-auto px-6 flex justify-between items-center
+fixed bottom-6 right-6 z-50 flex items-center gap-3
+absolute -top-1 -right-1 flex h-4 w-4
+animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75
+relative inline-flex rounded-full h-4 w-4 bg-white/20
+relative min-h-screen flex items-center pt-20 overflow-hidden bg-slate-50
+w-full h-full object-cover scale-110 grayscale opacity-40
+absolute inset-0 bg-gradient-to-b from-slate-50/0 via-slate-50/80 to-slate-50
+max-w-7xl mx-auto px-6 w-full grid lg:grid-cols-2 gap-12 items-center relative z-10
+text-xl text-slate-600 mb-10 max-w-xl leading-relaxed
+Unlock your potential at Ngong Town
+w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center text-amber-600
+Freyjose College is a leading professional technical institution located in the heart of Ngong Town.
+text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto
+Situated at The Praise Building, 1st Floor, we offer industry-relevant training in business, accounting, ICT, and beauty disciplines. Our mission is to equip students with practical, market-driven skills.
+flex flex-wrap justify-center gap-4 mb-12
+bg-white text-slate-600 border border-slate-200 hover:border-slate-300
+flex items-center gap-3 p-4 rounded-xl border border-slate-50 hover:bg-amber-50/30 transition-all
+absolute top-0 left-0 w-full h-full pointer-events-none overflow-hidden opacity-20
+max-w-7xl mx-auto px-6 relative z-10
+text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-amber-500 to-amber-200
+text-slate-400 text-lg max-w-2xl mx-auto leading-relaxed
+We transcend traditional education by blending academic rigor with professional artistry and technical precision.
+Courses recognized by top-tier industry bodies, ensuring your certification carries weight worldwide.
+Intensive, practical-first modules designed to move you from novice to professional at a high-end pace.
+Learn from practicing professionals who bring real-world case studies and secrets of the trade into the classroom.
+State-of-the-art labs and beauty studios that mirror the premium environments you
+Exclusive access to alumni circles and partnerships that open doors to Ngong
+Beyond training, we provide professional branding, interview mastery, and career pathing for every student.
+absolute inset-0 bg-gradient-to-br from-amber-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500
+py-32 bg-slate-50 scroll-mt-20 relative overflow-hidden
+max-w-7xl mx-auto px-6 grid lg:grid-cols-12 gap-16 relative z-10
+Join a community of ambitious learners at Freyjose College. Our application process is designed to be seamless, direct, and transparent.
+Applications reviewed within 48 business hours.
+Your personal information is encrypted and protected.
+Curriculums designed for local and international markets.
+shrink-0 w-10 h-10 bg-white rounded-xl shadow-sm border border-slate-100 flex items-center justify-center text-amber-600
+Our admissions office is open Mon-Fri, 8 AM - 5 PM.
+w-20 h-20 bg-green-100 text-green-600 rounded-full flex items-center justify-center mb-6
+Thank you for choosing Freyjose College. An admissions officer will contact you within 2 working days via email.
+w-5 h-5 border-2 border-white/30 border-t-white rounded-full
+By clicking submit, you agree to Freyjose College
+max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16
+Our academic advisors are ready to help you map out your professional journey.
+shrink-0 w-12 h-12 bg-white rounded-2xl flex items-center justify-center shadow-sm border border-slate-100
+The Praise Building, 1st Floor, Ngong Town
+grid lg:grid-cols-2 gap-12 items-center pb-20 border-b border-slate-800/60 mb-20
+Join our newsletter to receive the latest updates on intake dates, new course faculties, and campus news.
+flex-grow p-4 bg-slate-900/50 border border-slate-800 rounded-2xl outline-none focus:border-amber-500/50 transition-all placeholder:text-slate-600
+grid md:grid-cols-2 lg:grid-cols-12 gap-12 lg:gap-8 mb-20
+Empowering the next generation of professionals through practical, industry-aligned technical training in the heart of Ngong.
+w-12 h-12 rounded-2xl border border-slate-800 flex items-center justify-center text-slate-500 transition-all
+w-0 group-hover:w-2 h-px bg-amber-500 mr-0 group-hover:mr-2 transition-all duration-300
+The Praise Building, 1st Floor,
+pt-12 border-t border-slate-900 flex flex-col md:flex-row justify-between items-center gap-10
+flex flex-col md:flex-row items-center gap-6 md:gap-10
+flex items-center gap-2 group cursor-pointer
+w-12 h-12 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:border-amber-500 transition-all group
+Could not find root element to mount to

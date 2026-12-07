@@ -1,0 +1,722 @@
+forceFrameRate takes a positive int between 0 and 125, forcing frame rates higher than 125 fps is not supported
+change click focusin focusout input keydown keyup selectionchange
+focusout contextmenu dragend focusin keydown keyup mousedown mouseup selectionchange
+compositionend focusout keydown keypress keyup mousedown
+compositionstart focusout keydown keypress keyup mousedown
+compositionupdate focusout keydown keypress keyup mousedown
+beforetoggle cancel close invalid load scroll scrollend toggle
+M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2
+m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526
+M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16
+M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2
+M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16
+M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3
+M21.801 10A10 10 0 1 1 17 3.335
+m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z
+M17.596 12.768a2 2 0 1 0 2.829-2.829l-1.768-1.767a2 2 0 0 0 2.828-2.829l-2.828-2.828a2 2 0 0 0-2.829 2.828l-1.767-1.768a2 2 0 1 0-2.829 2.829z
+M5.343 21.485a2 2 0 1 0 2.829-2.828l1.767 1.768a2 2 0 1 0 2.829-2.829l-6.364-6.364a2 2 0 1 0-2.829 2.829l1.768 1.767a2 2 0 0 0-2.828 2.829z
+M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6
+M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z
+M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z
+M6 12.5V16a6 3 0 0 0 12 0v-3.5
+m15 12-9.373 9.373a1 1 0 0 1-3.001-3L12 9
+m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172v-.344a2 2 0 0 0-.586-1.414l-1.657-1.657A6 6 0 0 0 12.516 3H9l1.243 1.243A6 6 0 0 1 12 8.485V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5
+M19.414 14.414C21 12.828 22 11.5 22 9.5a5.5 5.5 0 0 0-9.591-3.676.6.6 0 0 1-.818.001A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.535 5.362a2 2 0 0 0 2.879.052 2.12 2.12 0 0 0-.004-3 2.124 2.124 0 1 0 3-3 2.124 2.124 0 0 0 3.004 0 2 2 0 0 0 0-2.828l-1.881-1.882a2.41 2.41 0 0 0-3.409 0l-1.71 1.71a2 2 0 0 1-2.828 0 2 2 0 0 1 0-2.828l2.823-2.762
+M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5
+M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8
+M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8
+M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z
+M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z
+M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z
+M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12
+M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17
+m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7
+M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0
+M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z
+M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z
+M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384
+M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8
+M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16
+M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z
+M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915
+M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z
+M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z
+M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z
+M10 14.66v1.626a2 2 0 0 1-.976 1.696A5 5 0 0 0 7 21.978
+M14 14.66v1.626a2 2 0 0 0 .976 1.696A5 5 0 0 1 17 21.978
+M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z
+M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2
+M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z
+M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z
+max-w-7xl px-6 md:px-12 w-full border-b border-zinc-900/30 pb-4 pt-2
+flex items-center gap-3 group shrink-0
+absolute inset-0 bg-gradient-to-tr from-amber-500/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity
+absolute inset-0 w-full h-full bg-gradient-to-r from-amber-500 to-amber-600 scale-x-0 group-hover:scale-x-100 transition-transform duration-500 ease-out origin-left z-0
+relative z-10 flex items-center gap-2
+animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75
+relative inline-flex rounded-full h-2 w-2 bg-amber-500
+relative flex flex-col items-center justify-center h-full w-full bg-white dark:bg-zinc-950 transition-colors duration-700
+relative z-10 w-full px-4 flex flex-col items-center
+absolute bottom-12 flex flex-col items-center gap-6 z-20
+p-4 bg-zinc-900 dark:bg-white text-white dark:text-black rounded-full shadow-2xl transition-colors duration-300 cursor-pointer
+absolute top-8 left-8 border-l border-t border-zinc-200 dark:border-zinc-800 w-12 h-12
+absolute bottom-8 right-8 border-r border-b border-zinc-200 dark:border-zinc-800 w-12 h-12
+We elevate wellness spaces across East Africa. Designing mathematically precise, acoustics-isolated premium commercial complexes, boutique centers, and five-star spa gems.
+Direct authorized curation of world-exclusive brands. Heavy-duty Olympic rigs, Halmstad triple-cured weights, and computerized motor benches built for heavy daily cycles.
+Integrating physical beauty with spatial layout safety. Engineered home sanctuaries and corporate workspaces that boost daily adoption and protect joint cartilage.
+relative w-screen h-screen min-h-screen bg-zinc-950 flex flex-col justify-between overflow-hidden pt-24 pb-12 px-6 md:px-12
+absolute inset-0 bg-gradient-to-b from-zinc-950 via-zinc-950/60 to-zinc-950 pointer-events-none
+relative z-10 max-w-7xl mx-auto w-full flex flex-col md:flex-row justify-between items-start md:items-center border-t border-zinc-900 pt-6 mt-4 gap-4
+w-2 h-2 rounded-full bg-amber-500 animate-pulse
+Cesena / Halmstad / Nairobi Suite
+relative z-10 w-full max-w-7xl mx-auto flex-1 flex flex-col justify-center items-center py-6
+grid grid-cols-1 lg:grid-cols-12 gap-8 items-center w-full
+flex flex-wrap gap-4 items-center pt-2
+lg:col-span-6 w-full flex flex-col items-center
+flex items-center justify-center gap-3 mt-8
+border border-zinc-900 bg-zinc-950/60 text-zinc-500 hover:text-zinc-300 hover:border-zinc-800
+relative z-10 max-w-7xl mx-auto w-full pt-6 border-b border-zinc-900 pb-8 flex flex-col md:flex-row justify-between items-center gap-8
+flex items-center gap-4 max-w-sm text-center md:text-left
+w-10 h-10 rounded-full bg-zinc-900/80 border border-zinc-800 flex items-center justify-center shrink-0
+Architecting the future of physical health. Trusted by Kenya
+flex-1 h-1 bg-zinc-900 rounded-full overflow-hidden
+relative bg-zinc-950 text-white py-24 md:py-32 overflow-hidden border-t border-zinc-900
+absolute top-0 left-1/4 h-full w-px bg-zinc-900/40 pointer-events-none
+absolute top-0 left-3/4 h-full w-px bg-zinc-900/40 pointer-events-none
+max-w-7xl mx-auto px-6 md:px-12 relative z-10
+grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-16 md:mb-24
+grid grid-cols-2 md:grid-cols-4 gap-px bg-zinc-900 border border-zinc-900 rounded-3xl overflow-hidden
+p-2.5 rounded-lg bg-zinc-900 group-hover:bg-amber-500/10 text-zinc-500 group-hover:text-amber-500 transition-colors
+absolute bottom-0 left-0 w-0 h-0.5 bg-amber-500 group-hover:w-full transition-all duration-500
+Bespoke residential sanctuaries tailored to your personal biomechanics and design aesthetic. Uncompromising luxury in your private quarters.
+Golden hour light catching modular dumbbells, natural oak wood panels, absolute peace.
+Inspire absolute luxury, spatial pride, ultimate personalization.
+Five-star guest wellness facilities with high-performance bio-calibrated equipment that commands prestige and high guest satisfaction.
+Floor-to-ceiling windows overlooking luxury pool, sleek black leather benches, minimal steel accents.
+Convey premier hospitality hospitality standards, brand distinction.
+High-capacity commercial spaces built for relentless performance, state-of-the-art diagnostics, and optimized floor traffic layout planning.
+Immaculate architectural perspective of heavy rack stations, LED accent lighting system, high-tech vibe.
+Demonstrate high mechanical output, structural reliability, membership monetization.
+Strategic wellness spaces that attract premium buyers and increase tenancy rates. Compact footprints with heavy-duty structural lifetime.
+A sophisticated urban rooftop gym showcase corner with a view of a city sky, sleek treadmill deck.
+Drive valuation upgrade, brand differentiation for real estate developers.
+Ergonomically safe athletic training facilities engineered for safe biomechanical development, recovery, and long-term joint health.
+Vast basketball court margins transitioning into an open-plan physical development area, uniform natural ambient values.
+Focus on duty of care, safety, peak athletic conditioning.
+Refined wellness stations engineered to optimize physical restoration, cognitive stamina, stress release, and corporate cohesion.
+Clean ergonomic stretching spaces integrated with plants, premium neutral carpeting, and smart equipment monitors.
+Inspire modern health, talent acquisition, dynamic wellness culture.
+relative bg-zinc-950 text-white py-24 md:py-32 border-t border-zinc-900
+max-w-3xl mb-16 md:mb-24 space-y-4 text-left
+Engineered for your exact context.
+We operate across six specialized sectors, with dedicated engineering teams custom-assigned to handle mechanical safety, acoustics, layout, and heavy-use maintenance.
+grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6
+absolute inset-0 z-0 opacity-40 group-hover:opacity-60 transition-opacity duration-700
+absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/70 to-transparent
+relative z-10 flex justify-between items-start
+p-3 bg-zinc-900/90 backdrop-blur-md rounded-2xl border border-zinc-800 text-amber-500
+h-px bg-zinc-900 group-hover:bg-amber-500/20 transition-colors w-full
+Serena Sanctuaries & Wellness Club
+Reimagined the flagship guest wellness facility by seamless orchestration of elite bio-calibrated strength machines alongside bespoke warm-ash hardwood panels. We custom designed high-density acoustic backing layers beneath the cardio deck to ensure complete sound-wave isolation from the premium bridal ballrooms underneath.
+100% physical sound dampening verification
+Hospitality Guest Wellness KPI upgraded to 98.7%
+Over 450 new high-paying local corporate members onboarded
+Safaricom HQ Executive Vitality Hub
+65% employee activation and wellness hub adoption
+Integrated dual-redundancy SLA maintenance contract
+Advanced digital diagnostic screens synced to active wrist-tags
+A brutalist yet pristine high-performance 600m² training complex designed for extreme duty. This project required precise floor weight load calculations and customized high-impact rubber platform installations with certified concrete anchors constructed for 180kg Olympic dropped lifts.
+Pre-launch membership allocation sold out in 45 days
+Integrated computerized floor ventilation and aroma therapy systems
+Zero equipment maintenance downtime logged in 18 months
+Optimized a comprehensive athletic physical training room for future elite athletes. Installed highly robust joint-safe machines with customized resistance cams designed to safely support growing skeletal joints while providing high neurological development feedback.
+Gold-standard safety certification and technical clearance
+Accommodates up to 180 student-athletes daily
+0 injuries reported since immediate operational handoff
+The Solitaire Heights Rooftop Spa Gym
+Constructed an immersive glass-enclosed physical penthouse sanctuary overlooking the capital skyline. The structural layout uses spatial weight balancing matrices and premium powder-coated frames to defend equipment from natural rooftop humidity and UV exposure.
+Property pre-sales velocities increased by 35% in 60 days
+Acoustic composite plates placed under structural beams
+flex flex-col md:flex-row md:items-end justify-between mb-16 md:mb-24 gap-6
+p-3.5 rounded-full border border-zinc-800 bg-zinc-950/80 hover:bg-zinc-900 text-zinc-400 hover:text-white transition-all cursor-pointer
+grid grid-cols-1 lg:grid-cols-12 gap-12 items-center
+absolute inset-0 bg-gradient-to-t from-zinc-950/90 via-transparent to-transparent pointer-events-none
+We analyze your footprint, structural load limits, target audience density, and aesthetic parameters. Before a single machine is chosen, we evaluate the spatial planning.
+Our architectural experts generate optimized physical traffic layouts. We establish clear line-of-sight configurations and maximize safety margins around high-duty zones.
+Using state-of-the-art computer-aided tools, we curate high-fidelity architectural rendering drafts. You will walk through the exact space digitally before commitment.
+Direct authorized curation of world-exclusive brands. Halmstad weights, Cesena bio-benches, and custom-stitched upholstery imported specifically for your project.
+Our highly trained certified engineers secure, bolt, anchor, level, and calibrate every machine with surgical tolerances on absolute centerlines.
+Proactive monthly inspection schedules that entirely bypass failures. We log and optimize cable tensions, guide-rod alignments, and overall operation durability.
+A rapid-action engineering squad standby with immediate localized replacement parts. Your wellness facilities will never suffer unnecessary downtime.
+absolute top-0 left-0 w-32 h-32 border-l border-t border-zinc-900 pointer-events-none
+absolute bottom-0 right-0 w-32 h-32 border-r border-b border-zinc-900 pointer-events-none
+grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-20 md:mb-28
+We eliminate the fragmentation of using multiple contractors. Our integrated team of design, structural engineering, procurement, and emergency technicians guide you safely through every split-second blueprint coordinate.
+grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6
+p-3 bg-amber-500/10 text-amber-500 rounded-xl w-fit
+Need a custom blueprint proposal?
+Our design studio is ready to model your architectural blueprints. Send us your floor measurements for a 48-hour feasibility preview.
+Precise unilateral weight paths engineered to distribute pressure safely across muscle insertions, avoiding strain on joint capsules.
+Low-friction, counterbalanced pulley assemblies enabling infinite planes of resistance. Ideal for sports recovery and performance kinetics.
+Zero-tolerance iron castings encased in triple-cured non-scrafe urethane shields. Diamond-pattern dry-grip knurled chrome handles.
+Anti-slip medical compound grips and high-density foam rollers designed to preserve pristine hand posture and stimulate fascia release.
+relative bg-black text-white py-24 md:py-32 overflow-hidden border-t border-zinc-900
+absolute inset-0 bg-gradient-to-b from-zinc-950 via-black to-zinc-950 pointer-events-none
+text-center max-w-2xl mx-auto space-y-4 mb-20
+text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-amber-200
+We reject the typical focus on raw iron and generic steel tubes. We design around the interaction between muscle tissue, skeleton angles, and spatial elegance.
+border-zinc-900 bg-zinc-950/60 text-zinc-400 hover:text-zinc-200 hover:border-zinc-800
+absolute inset-0 opacity-20 group-hover:opacity-30 transition-opacity duration-500 z-0 pointer-events-none
+absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent
+relative z-10 flex justify-between items-start text-left
+relative z-10 space-y-4 text-left my-auto
+relative z-10 pt-6 border-t border-zinc-900
+Founded in Nairobi to eliminate compromised fitness imports. We have steered over 720 luxury commercial and state projects from initial design to active operation.
+We analyze joint loads and physical user paths. Our designs match muscle kinematics perfectly, preserving long-term structural cartilage and physical posture.
+Our installation engineers are directly trained and certified in Halmstad and Cesena. We execute complete laser calibration on centerlines for absolute safety.
+We backup all client complexes with robust localized maintenance parts inventories, preventing delayed international wait times.
+Select bespoke leather stitch colors, custom-enameled weight stacks, or elegant physical frame coatings matching your company environment.
+Operating rapid response centers across Nakuru, Eldoret, Kisumu, Mombasa, and Nairobi. Anywhere in Kenya, our technicians arrive in hours.
+We reject cheap imports and compromised generic biomechanics. We deliver a complete engineering promise backed by strict local SLAs, direct brand-authorized warranties, and continuous localized emergency support.
+grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8
+p-3 bg-zinc-900 text-zinc-400 group-hover:bg-amber-500/10 group-hover:text-amber-500 rounded-2xl w-fit transition-colors duration-300
+pt-4 border-t border-zinc-900 flex justify-between items-center
+relative overflow-hidden rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6 transition-all hover:shadow-lg hover:border-zinc-700/80 md:p-8 text-left
+flex flex-col gap-4 justify-between h-full relative z-10
+flex items-center gap-4 justify-start pt-2
+Regional Director of Wellness & Leisure
+Director of Workspace Vitality & Health
+Designing and installing our flagship Executive Wellness Suites at Safaricom HQ was highly demanding. Fitness Solutions integrated smart software monitors with our internal security cards, resolving every complex coordinate with absolute transparency. Their preventative maintenance team prevents issues before they occur.
+We execute massive volume, operating 18 hours daily. Standard consumer fitness importers simply couldn
+absolute top-0 right-0 w-48 h-48 border-r border-t border-zinc-900 pointer-events-none
+max-w-7xl mx-auto px-6 md:px-12 relative z-10 w-full
+who manage massive capital assets.
+We understand that commercial wellness spaces represent massive structural investments. Our testimonials aren
+grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch
+relative group flex flex-col h-full bg-zinc-950 rounded-2xl transition-all duration-300
+px-6 py-4 bg-zinc-950 border-t border-x border-zinc-900 rounded-t-2xl flex justify-between items-center text-left
+mt-12 p-6 rounded-2xl bg-zinc-900/20 border border-zinc-900/60 flex flex-col md:flex-row items-center justify-between text-left gap-4
+Are you auditing an existing architecture site design?
+We offer complete peer reviews matching acoustic structural load limits and joint load kinematics.
+Every frame we procurement-inspect is guaranteed free-wobble and mathematically balanced.
+We never copy layouts. We draft fresh physical vectors designed dynamically around your building
+We act not as sales agents, but as long-term facility partners, retaining client assets
+w-full h-full object-cover grayscale contrast-125 scale-102 group-hover:scale-100 transition-transform duration-1000
+absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/40 to-transparent pointer-events-none
+Fitness Solutions Kenya was established with a singular mission: to eradicate low-grade gym imports across East Africa, replacing them with mathematically precise, acoustically balanced, and bio-tested environments. We are physical developers. We are spatial curators.
+p-2.5 bg-zinc-900 rounded-lg text-amber-500 shrink-0
+Hello Fitness Solutions Kenya. I would like to consult on a premium fitness facility project.
+absolute inset-0 z-0 opacity-15 pointer-events-none
+w-full h-full object-cover grayscale contrast-150 scale-102
+absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/90 to-zinc-950
+max-w-4xl mx-auto text-center space-y-4 mb-16 md:mb-24
+text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-amber-200 to-zinc-100
+Do not leave your physical spaces to chance or cheap, uncalibrated imports. Partner with Kenya
+max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-start
+Click any of our priority channels below for immediate direct routing. We guarantee professional, structured interactions with no generic sales script loops.
+p-4 bg-zinc-900/60 border border-zinc-800 rounded-2xl space-y-2 text-center sm:text-left
+SUITE: Halmstad House, Karen Main Bypass, Nairobi
+SLA GUARANTEE: Site audit completed in 48 hours.
+BIOMECHANICAL WARRANTY: Global brand standard coverage.
+Your Project Layout is Custom-Engineered by Our Experts
+Rather than standard catalog selling, your facility specifications will be designed in real-time coordinates under certified architectural supervision.
+p-4 bg-zinc-950/80 rounded-xl border border-zinc-900 space-y-1
+Accurate spacing layout configurations mapping custom cardio & weights.
+Calibration of weight load parameters based on target user volume velocity.
+Subfloor slab ratings, architectural vibration absorption buffers, and noise isolation.
+Uptime coverage guarantees and fast response from our Nairobi parts hub.
+Proceed to secure contact desk
+bg-zinc-950 text-white border-t border-zinc-900 py-16 px-6 md:px-12 relative overflow-hidden
+absolute left-1/4 top-0 bottom-0 w-px bg-zinc-900/40 pointer-events-none hidden lg:block
+absolute left-1/2 top-0 bottom-0 w-px bg-zinc-900/40 pointer-events-none hidden lg:block
+absolute left-3/4 top-0 bottom-0 w-px bg-zinc-900/40 pointer-events-none hidden lg:block
+max-w-7xl mx-auto relative z-10 space-y-12
+grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12 items-start text-zinc-400
+The premium standard of athletic curation, spatial acoustics, ergonomic installation, and predictive maintenance.
+Fitness Solutions Kenya is an independent, authorized contractor and curation consultancy operator. Trademarks of Technogym, Watson Gym, Keiser, and Eleiko belong to respective worldwide entities.
+flex flex-col md:flex-row md:items-center gap-2 md:gap-4 text-center md:text-left
+Fitness Solutions Kenya Ltd. All Rights Reserved.
+flex items-center gap-1.5 hover:text-white transition-colors group
+Hello Fitness Solutions Kenya. I am interested in your custom solutions and luxury gym setup.
+We analyze your spatial volume, subfloor acoustic rating, load limits, and user profiles. We diagnose physical layout limits before proposing a single equipment asset.
+Our architectural planners generate optimized traffic flow layouts, mapping high-impact weight drops and visual clear lines to balance density with elegant movement.
+Using state-of-the-art computer-aided design tools, we create high-fidelity walkthroughs so you experience the textures, light, and distances digitally.
+Authorized brand selection optimized for user stature, cartilage preservation, and motor resistance paths. Every machine is tailored for biomechanical integrity.
+Our secure transport network guarantees shock-proof delivery of high-value calibrated frames directly from warehouses in Nairobi to your venue.
+Direct certified mechanics execute concrete anchoring, perfect horizontal levelling, and electronic tension calibration with zero structural deviation.
+Proactive preventative maintenance including cable diagnostic tests, structural alignment reviews, and immediate priority response intervals.
+Sub-floor acoustics correction and bespoke cardiovascular layouts designed to protect guest comfort in corporate meeting suites located directly lower.
+100% Acoustic Isolated & Guest Satisfaction High
+A fully integrated digital corporate lounge containing high-density resistance zones, connected server telemetry, and smart card check-ins.
+65% Employee Adoption Boost in 6 Months
+An 18-hour continuous heavy-volume athletic complex formatted with Halmstad-spec multi-axis steel grids, high-impact rubber zones, and luxury lockers.
+Zero Structural Cable Failures Post-Launch
+relative w-full min-h-screen flex flex-col justify-center items-center py-32 px-6 md:px-12 overflow-hidden border-b border-zinc-900
+w-full h-full object-cover grayscale contrast-125 brightness-50
+absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/70 to-zinc-950
+max-w-7xl mx-auto relative z-10 w-full text-left grid grid-cols-1 lg:grid-cols-12 gap-12 items-center
+PORTFOLIO OF SERVICES // ARCHITECTURAL KINETICS
+Fitness Facility Solutions in Kenya.
+We deliver complete, certified gym installation in Kenya alongside professional 3D layout blueprints, acoustic design, and biomechanical planning. We partner with hotels, corporates, developers, and premium residences to build spaces that perform.
+Certified Halmstad & Cesena mechanics
+Instant spare access & 24hr emergency SLA
+Service centers across Kenya, Mombasa & Nakuru
+relative bg-zinc-950 py-24 md:py-32 overflow-hidden border-b border-zinc-900
+Many assume a fitness project is merely about dragging iron stacks and treadmills into a vacant concrete room. This shortcut damages properties and risks injury. A premium facility is a carefully tuned biometric engine.
+We design with complete spatial geometry: optimizing air flow velocity, subfloor vibration dampening thresholds, and direct screen sight-lines that keep users immersed. We govern every variable from structural feasibility to lifetime preventative tune-ups.
+Corporate and Architectural Layout Design Review
+w-full h-full object-cover grayscale contrast-125 transition-transform duration-1000 group-hover:scale-105
+absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/20 to-transparent pointer-events-none
+In-situ testing for acoustic waves. We calibrate sound isolation plates, spatial vectors, and mechanical anchor tolerances.
+Step away from standardized commercial layouts. We craft exquisite private training gyms designed strictly around your body
+p-5 bg-zinc-900/40 border border-zinc-900 rounded-2xl text-xs space-y-2 text-zinc-400
+Low-noise acoustic weight plates design
+Tailored upholstery stitching matching your interior design
+w-full h-full object-cover grayscale contrast-110 group-hover:scale-102 transition-transform duration-700
+absolute inset-0 bg-gradient-to-t from-zinc-950/80 to-transparent pointer-events-none
+Five-star hospitality expects zero friction. We design quiet wellness lounges that act as premium amenities, attracting corporate travelers, high-value guests, and enhancing your brand
+Interactive Bluetooth equipment with user tracking
+Shock-absorbing layered subfloors restricting noise
+Robust support response minimizing visitor friction
+w-full h-full object-cover grayscale contrast-120 group-hover:scale-102 transition-transform duration-700
+Operating a public training club is a mechanical race. Your frames must endure massive hourly loads, continuous sweat exposure, and heavy manual adjustments. We supply heavy-duty structural rigs calibrated for lifetime endurance.
+Multi-pile frame structures featuring heavy structural steel
+Space layout strategies protecting high-traffic zones
+Emergency direct dispatch mechanics securing continuous uptime
+w-full h-full object-cover grayscale contrast-125 group-hover:scale-102 transition-transform duration-700
+Retaining residents with elite design.
+B2B real-estate developers in Nairobi are using premier wellness architecture to separate luxury coordinates from generic flats. We construct efficient multi-user fitness packages that attract families and command high rent margins.
+Maximum efficacy layout designed for limited sizes
+Heavy-stability frames needing minimal physical oversight
+Custom access and safety protocols for multi-family complexes
+Academic athletic frameworks require rigorous safety configurations. We design mechanical training fields that prevent skeletal fatigue while supporting team training, young muscle adaptation, and absolute impact tracking.
+Enclosed weight tracks preventing finger/crush injuries
+Ergonomic biomechanical routes preventing spinal overload
+Chemical-resistant materials certified for easy disinfection
+w-full h-full object-cover grayscale contrast-115 group-hover:scale-102 transition-transform duration-700
+relative bg-zinc-950 py-24 md:py-32 overflow-hidden border-b border-zinc-905 border-zinc-900
+Elevating staff morale & focus.
+Safaricom and top corporate leaders trust Fitness Solutions to format private workplace wellness suites. We minimize workspace fatigue, helping employees transition smoothly from desktop tasks back to positive physical motion.
+Cardiovascular systems pairing with employee wearable devices
+Postural recovery accessories targeting shoulder and lower back pain
+Integrated space flows encouraging fast 30-minute express training
+High Tech Corporate Wellness Desk
+grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-20
+From blueprint to active handoff.
+We handle the fragmentation of using multiple builders. Our unified team guides you safely through every single mechanical draft coordinate to guarantee absolute safety and performance standards.
+grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 text-left
+p-2.5 bg-zinc-900 rounded-xl group-hover:bg-amber-500 group-hover:text-zinc-950 transition-colors
+EXECUTION SLA: CERTIFIED PROCESS • FS-PRO
+We protect client investments by keeping custom mechanical components fully in stock inside Nairobi headquarters. This removes standard international delays, keeping your facility running continuously at 99.8% mechanical uptime.
+grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-left
+p-8 rounded-3xl border border-zinc-900 bg-zinc-950/40 relative group hover:border-zinc-800 transition-colors
+p-3 bg-zinc-900 text-amber-500 rounded-xl w-fit
+Our founders and advisors are gym veterans with 15+ years formatting health sanctuaries throughout East Africa.
+We understand anatomical loads. Our equipment alignments minimize joint cartilage wear and prioritize skeletal protection.
+We reject manual guesswork. Our mechanics employ professional lasers to secure perfect axis leveling and subfloor balance.
+From Nairobi to Eldoret, Nakuru, Kisumu, and Mombasa. Our rapid mechanics drive priority intervals directly to you.
+We avoid template copying. Every viewport, path, color, and textile is structured to complement your workspace atmosphere.
+flex flex-col md:flex-row justify-between items-start md:items-end mb-16 md:mb-24 text-left gap-4
+Explore All Archive Project Logs
+group relative rounded-3xl border border-zinc-900 bg-zinc-950 overflow-hidden shadow-xl
+absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/20 to-transparent
+relative bg-zinc-950 py-24 md:py-32 overflow-hidden
+absolute inset-0 z-0 opacity-10 pointer-events-none
+w-full h-full object-cover grayscale contrast-150
+max-w-4xl mx-auto text-center space-y-4 mb-20
+text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-amber-200 to-white
+s premier fitness architects. Submit your floor plan dimensions below for a complimentary 3D feasibility study.
+HQ: Halmstad House, Karen Main Bypass, Nairobi, Kenya
+Complete liability clearance and building load reviews.
+Feasibility feedback delivered within 24 hours.
+Design Your Facility Live with Our Team
+Our comprehensive, master alignment questionnaire is hosted on our main Contact page. Take 3 minutes to submit your spatial coordinates, and our certified engineering planners will compile a complete 2D layout and 3D CAD modeling analysis for your project.
+• GUARANTEED CALLBACK WITHIN 3 BUSINESS HOURS •
+s consult on our architectural fitness project and premium gym design.
+s leading premium hotel franchise requested an acoustically isolated, beautifully illuminated fitness retreat, our spatial engineers worked hand-in-hand with their internal architects. Traditional heavy structures were bypassed for multi-layered micro-shock absorbers to restrict noise bleed to suites directly underneath.
+100% sound containment & absolute client rating score
+Designed for intensive daily employee usage, this high-performance tech suite pairs mechanical integrity with modern digital monitors. Raw industrial structures host biometric cardio sectors, customized free weight bays, and custom posture alignment systems.
++65% workforce health adoption inside the first 120 days
+A massive, coastal athletic sanctuary constructed to resist highly corrosive sea elements. Premium powder-coated double-aligned rigs and custom-molded polymer weight plates were laser-set across 1,000 square meters of high-density shock rubber flooring.
+Zero mechanical cable fatigue reported over 24 months of heavy operation
+A compact, highly-efficient penthouse workspace designed for residential buyers expecting premium lifestyle amenities. We optimized physical sightlines to prioritize beautiful Lake Victoria coordinates while using low-vibration cable gear.
+Directly cited in sales literature as a premium driver for real estate unit acquisitions
+Great Rift Valley Scientific Training Complex
+Built inside a private educational institution to cultivate youth athletic development. Features ergonomic biomechanical paths preventing early spinal fatigue, fully enclosed weight stacks to limit injury risks, and clean antimicrobial synthetic materials.
+Nurturing 400+ junior student-athletes under safe biomechanical standards
+Massive volume platforms formatted with high-grade carbon iron, structural steel grids, and high-uptime electronics.
+Hotels & Resorts Wellness Lounges
+Five-star ambient sanctuaries engineered to keep operations quiet, utilizing custom fabrics and unified design codes.
+Ergonomic spaces mapped directly with staff wellness, designed to stimulate mental focus and reverse desktop fatigue.
+Space-maximizing setups configured to attract buyers, boost property valuations, and ensure safety.
+Youth-friendly training fields equipped with fully enclosed stacks and ergonomic curves to secure body growth and prevent early fatigue.
+Elegant private home training sanctuaries styled strictly around luxury interiors, low acoustics, and custom finishes.
+Fitness Solutions Kenya Gym Installation Portfolio
+w-full h-full object-cover grayscale contrast-125 brightness-45
+absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/70 to-zinc-950 pointer-events-none
+These are not retail store mockups. Every image below represents a live, high-uptime fitness environment developed in Kenya, Mombasa, or across the East African region. Meticulously designed, acoustically contained, and biomechanically preselected.
+East Africa Network Hub Service Centers
+max-w-7xl mx-auto px-6 md:px-12 text-left
+Successful wellness environments do not happen by accident. Every space we design represents the delicate reconciliation of light angles, structural limits, floor acoustics preservation, and physiological stature metrics.
+We integrate engineering logic with architectural beauty, selecting appropriate resistance ranges, cardio software interfaces, and structural framing. This guarantees a safe human container and a resilient asset.
+Elite Architects reviewing floor blueprints
+A certified spatial designer mapping subfloor concrete vibrations using high-frequency layout wave models.
+flex flex-col md:flex-row justify-between items-start md:items-end mb-16 text-left gap-4
+border border-zinc-900 bg-zinc-950 text-zinc-500 hover:text-zinc-300
+absolute inset-0 bg-gradient-to-t from-zinc-950/70 to-transparent pointer-events-none
+p-4 bg-emerald-500/5 rounded-2xl border border-emerald-500/10 space-y-1 text-left
+max-w-7xl mx-auto px-6 md:px-12 w-full relative z-10
+max-w-3xl mx-auto text-center space-y-4 mb-20
+Symmetrical architectural wide-angle photographs highlighting cardiovascular zones, custom structural carbon iron rigs, and luxurious, pristine corporate layouts.
+Fitness Solutions Kenyan installations detail
+w-full h-full object-cover grayscale contrast-110 group-hover:grayscale-0 group-hover:scale-102 transition-all duration-700
+absolute inset-0 bg-gradient-to-t from-zinc-950/70 via-transparent to-transparent pointer-events-none
+max-w-3xl mx-auto text-center space-y-4 mb-20 text-left md:text-center
+grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-left
+absolute inset-0 bg-gradient-to-t from-zinc-950 to-transparent
+p-8 flex-1 flex flex-col justify-between
+max-w-7xl mx-auto px-6 md:px-12 relative z-10 w-full text-left
+Outdated hotel gyms, unutilized apartment basement spaces, or generic workspace corners transformed into beautiful, synchronized kinetic engines.
+p-4 bg-zinc-900 border border-zinc-850 rounded-2xl text-xs space-y-1 text-zinc-400
+We audit spatial limitations, subfloor acoustic wave capacity, and electrical infrastructure points beforehand.
+Low structural density, uncalibrated subfloor sound waves, and cheap weight importers risk property deterioration.
+Laser-aligned multi-level frames featuring clean acoustic shock absorbers, high-grade physical components, and pristine visual elegance.
+grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6
+p-6 rounded-3xl border border-zinc-900 bg-zinc-950 text-left space-y-4
+Site auditing, analyzing subfloor acoustics capacity, mapping traffic clear lines, and physiological profiles.
+Direct interviews with facilities management to secure lifetime objectives, uptime target metrics, and brand positioning.
+Lifetime preventative maintenance including regular diagnostic cable reviews, software telemetry checks, and fast support.
+relative bg-zinc-950 py-20 overflow-hidden border-b border-zinc-900
+We act as trusted partners to prestigious East African corporations, hotels, embassies, and private residences.
+grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-8 items-center justify-items-center opacity-75
+Commercial wellness setups are notable investments. Our partners share real, documented testimonies highlighting our subfloor acoustics isolation, custom layouts, and 99.8% mechanical uptime logs.
+We had severe structural vibration concerns at our premium CBD wellness suite. Guest events underneath were being disrupted by raw shock drops. The technical team at Fitness Solutions calculated horizontal concrete lines and designed multi-tiered shock absorption plates. Perfect sound isolation and spotless elegance.
+Our executive suite demands absolute reliability. Fitness Solutions set up beautiful, modern cardiovascular zones pairing directly with employee smart cards. Technical support is swift and spare components are stocked directly within Nairobi, securing zero developer headaches.
+We operate 18 hours daily. Cheap importers simply couldn
+grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8
+p-8 rounded-3xl border border-zinc-900 bg-zinc-950 text-left space-y-1
+Eradicating uncalibrated imports across the region.
+Custom commercial, hotel, and private layouts.
+High-uptime calibrated iron stacks and cardio assets.
+Preventative spare components stored in Karen HQ.
+Ultra Luxury Finished Athletic Space
+w-full h-full object-cover grayscale contrast-125
+s leading wellness architects. Submit your coordinates or request a complimentary site layout review.
+max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-start text-left
+Converse directly with a Kenya-certified layout engineer. No sales script loops or boring retail copy. Honest structural planning.
+SUITE: Halmstad House, Karen Bypass, Nairobi
+The primary project submission module has been relocated to our central Contact page for streamlined B2B clearance. Submit your site dimensions and programmatic requirements, and our resident architectural planners will finalize your custom mockups.
+• ASSIGNED PLANNER RESPONSE SLA: 3 HOURS •
+absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/80 to-zinc-950 pointer-events-none
+max-w-4xl mx-auto relative z-10 w-full text-left space-y-8
+CURATED SHOWROOM // CAPABILITY DECK
+We do not run checkout screens or push generic discount packages. Fitness Solutions Kenya is a trusted advisory portal delivering class-leading commercial-grade athletic platforms carefully configured for long-term value, mechanical perfection, and architectural harmony.
+grid grid-cols-2 md:grid-cols-4 gap-4 pt-4 border-t border-zinc-900/80 max-w-3xl
+Most equipment sellers provide catalogs and drop boxes of generic hardware. We do things differently. We position ourselves as technical consultants to property developers, corporate boards, hotels, and homeowners.
+Before selecting a treadmill, bike, or strength stack, our system analyzes:
+Architect and Consultant Spatial review
+absolute inset-0 bg-gradient-to-t from-zinc-950/80 via-transparent to-transparent pointer-events-none
+KENYA // KAREN ADVISORY ROOM 01
+text-center space-y-4 mb-16 max-w-2xl mx-auto
+Our equipment catalogs are segmented strategically to match spatial capacity, expected uptime ratios, and user demographics.
+flex flex-wrap gap-2 justify-center mb-16
+border border-zinc-900 bg-zinc-950 text-zinc-500 hover:text-zinc-350
+w-full h-full object-cover grayscale contrast-110
+Designed For Endurance, Performance, And User Experience
+Cardiovascular assets should elevate user heart health while protecting anatomical joints. Our selection features self-powering treadmills with multi-layered shock decks, high-intensity exercise bikes, low-fatigue ellipticals, smooth fluid rowing simulators, and industrial stair climbers.
+p-4 bg-zinc-900/60 border border-zinc-850 rounded-2xl text-xs space-y-2 text-zinc-300
+flex flex-wrap items-center gap-6 pt-2
+Heavy structural carbon weight station
+Built To Perform Under Demanding Conditions
+• Fully shielded linear sliders
+• Ergonomic grip polymer handles
+Precision knurled urethane dumbbell rows
+Essential Tools For Serious Training
+The physical interface between athlete and gravity must feel perfect. We supply professional-grade solid urethane dumbbells with flawless laser-set labeling, cold-alloy knurled barbell shafts, high-density rubber olympic bumper plates, balanced kettlebells, and heavy vertical storage structures to eliminate floor clutter.
+• Textured anti-slip surface knurling
+• Solid multi-tier geometric racks
+High speed athletic mobility turf with rigging
+Movement-Focused Training For Modern Facilities
+Massive high volume fitness commercial campus
+Designed For High-Traffic Fitness Facilities
+Commercial gyms, prestigious hotels, corporate wellness campuses, premium schools, and luxurious apartments run operations on a non-stop basis. Outdated consumer platforms will trigger early breakdown cycles. We spec solid industrial heavy-duty installations equipped with wear-resistant coatings and easy service pathways.
+• Full Scale commercial centers
+Neat details of custom rubber flooring and mat stacks
+The Finishing Touches That Elevate the Fitness Experience
+Great architectural layouts fail if structural noise bleeds downward. We solve complex subfloor acoustics using double-vulcanized antimicrobial rubber rolls, pristine modular vertical racks, solid polyurethane accessory locks, stretching mats, and premium spatial equipment labels.
+• High density shock floor tiles
+• Tailored vertical storage designs
+• Durable non-absorbent foam mats
+• Stainless weight storage rods
+text-center space-y-2 mb-12 max-w-xl mx-auto text-left md:text-center
+h-px bg-zinc-900 w-16 mx-auto my-3
+We maintain direct sourcing contracts with prestigious global pioneers in physiological engineering, guaranteeing original manufacturer calibration.
+grid grid-cols-2 md:grid-cols-4 gap-8 justify-items-center opacity-70
+A digital PDF description cannot match the bodily feeling of pulling dynamic steel plates on a calibrated direct-axis pulley. We warmly invite hotel operators, property developers, and master-level personal training center clients to our Nairobi Karen headquarters for custom test sessions.
+• Floor planning mockups using physical layouts
+• Comparative noise checks across multiple rubber flooring ranges
+• Ergonomic frame stature comparisons
+Tactile machine selector adjustment in showroom
+Quiet cardio drives, elegant color matching, and foolproof interface screens to reduce support burdens from changing international guests.
+Ergonomically pre-tested layouts built to reverse desktop workspace posture fatigue and spark employee physical adoption rates.
+Extreme high-uptime cable guides, multi-axis heavy carbon frames, and high density polyurethane drops built for 18-hour continuous operations.
+Fully enclosed load piles, antimicrobial surfaces, and balanced biological arcs built to protect teenage joint development safely.
+Bespoke silent setups built with low ambient noise levels and sleek textures to complement individual home interiors.
+Equipping a commercial wellness facility requires careful asset management. Avoid buying excess cardio frames that end up collecting dust, or selecting structures with uncalibrated movement angles that cause customer fatigue.
+pt-4 flex flex-wrap items-center gap-6
+Download Expert Buying Guide PDF
+flex gap-4 items-start pb-4 border-b border-zinc-900
+Map actual demographic peak hours to calculate optimal cardio versus weights layouts.
+Identify weight drop zones to preserve subfloor structures and isolate sound travel.
+Select cable structures and weights aligned with natural human posture limits.
+Activate custom preventative care agreements to secure long-term physical asset values.
+8mm solid carbon framing, flawless double-powder coatings, and wear-resistant polymer shields to protect cables from ongoing friction.
+Movement axes aligned precisely with natural human ranges to reduce joint fatigue and protect physical posture limits.
+Quiet self-generating power drives, smooth-gliding guide cables, and soft tactile leather padding.
+Fully shielded stack weights, dynamic magnetic security pins, and fail-safe safety clamps to eliminate guest injuries.
+We stock extensive factory backup spare parts in our Nairobi warehouse, securing rapid repair cycles.
+Tier-one certified fitness assets hold up to 60% of their values over multiple years of use, outperforming generic imports.
+p-8 rounded-3xl border border-zinc-900 bg-zinc-950 text-left space-y-4 hover:border-zinc-800 transition-all
+w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-500
+We back our advice with physical facility performance parameters. Read reviews from completed hotel gym expansions, commercial sports centers, and upscale residential apartment assets.
+grid grid-cols-1 lg:grid-cols-3 gap-6 text-left
+The personalized cardiorespiratory equipment from Fitness Solutions has operated for over 36 months of intense hotel guest use without a single failure or slipped belt. Outstanding spatial planning.
+Serena Resorts Group East Africa
+Their biomechanics stacks completely solved our corporate coaching compliance targets. Prior setups caused user complaints, but this line fits employees perfectly.
+Purchasing tier-one assets through their advisory saved our company up to 85% in cumulative third-year repairs compared to cheap generic alternatives.
+absolute inset-0 z-0 opacity-20 pointer-events-none
+Majestic high end wellness environment
+absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/80 to-zinc-950
+Choose absolute confidence over guesswork. submit your layout parameters to have our senior consultants evaluate your goals.
+Converse directly with a Kenya-based certified layout engineer. No sales script loops or boring retail copy. Honest structural planning.
+HQ ADDRESS: Karen Bypass Interchange, Nairobi
+Our official hardware allocation and 3D environment modeling tools are managed collectively on our central Contact page. Specify your exact gym category and dimensional specs there to receive a certified technical layout plan directly from our Nairobi design office.
+• CALIBRATION COMPLIANCE DISPATCH: 2 HOURS •
+Hello Fitness Solutions Kenya team, I would like to consult on an upcoming facility project.
+Recognizing a Void in Technical Integrity
+The Regional Supply Chain Standard
+As global supply models locked down, Fitness Solutions invested heavily in establishing major warehousing coordinates in Nairobi and Mombasa. While rival importers shuttered due to container shortages, we maintained a constant inventory of ready-to-deploy multi-gym cages, thick shock rubber, and pristine biomechanical selectors. This strategic foresight solidified us as East Africa
+Our word is a structural covenant. We recommend hardware calculated for real traffic, never for quick margins, and we deliver transparent timelines on all ocean-freighted assets.
+Every weld inspected, every bearing oiled. We enforce a 0.2mm precision tolerances across all heavy duty steel frames, ensuring zero-slop motion arcs.
+We bridge architecture and biological mechanics. From soundproofing high-rise concrete slabs to configuring self-generating green generator suites.
+We live on your floor. Our rapid response system allocates experienced service specialists to any commercial site within 24 hours of technical dispatch.
+Uptime is a crucial metric. Our preventative maintenance protocols prevent wear cycles, guaranteeing your wellness suite is perpetually operational.
+We source exclusively from top-tier fabrication plants employing double-cured electrostatic powder coats, military-grade cable cores, and double-stitched leather pads.
+We conduct exhaustive multi-hour interviews to define expected member capacities, peak traffic patterns, ambient noise tolerances, and structural slab engineering constraints. We listen to your vision before touching a blueprint.
+Spatial Routing & Flow Mapping
+Our planning experts compile comprehensive zoning pathways. We calculate ideal walkways, safety fields around running machines, and locate proper electrical outputs to eradicate hazardous visual cable lines on the gym floor.
+Using custom CAD software, we map your room in high-fidelity layouts. This allows you and your architects to preview exact equipment locations, sightlines, color pairings, lighting levels, and dynamic kinetic flow paths before fabrication.
+Rather than pushing generic bundles, we spec the absolute ideal cardio decks, variable resistance weight stacks, knurled free weights, and non-porous acoustic flooring tiles that align perfectly with your facility
+Pristine Logistics & Protective In-Transit Routing
+Our heavy shipping crews dispatch assets in protective double-walled packaging using dedicated, secure transport vehicles. From port clearance to offloading, we guarantee your high-end equipment remains fundamentally flawless.
+Accumulating a decade of field mastery, our master technicians assemble and calibrate every component. We bolt, balance, slide-test, and run telemetry checks on each system until the entire facility mirrors architectural blueprints.
+Proactive Guard Maintenance & Lifetime SLA Support
+We stay after the launch. Through regular preventative maintenance schedules, spare part stock-buffering, and 24-hour on-call support team availability, we protect your hardware investment for decades to come.
+Bespoke Fitness Solutions in Kenya.
+For over a decade, Fitness Solutions Kenya has helped organizations, developers, hospitality brands, and residential operators across East Africa create high-end fitness environments configured for long-term physiological optimization and success.
+We empower property developers, corporate boards, schools, and private homeowners to:
+grid grid-cols-2 md:grid-cols-3 gap-4 pt-2
+p-3 bg-zinc-900/50 border border-zinc-900 rounded-xl flex flex-col justify-between
+Our creative team in deep planning discussions
+w-full h-full object-cover grayscale contrast-125 hover:scale-105 transition-transform duration-700
+NAIROBI HQ // DRAFTING DECK 04
+grid grid-cols-1 lg:grid-cols-12 gap-12 items-start
+Click through our core growth phases to understand how we set the baseline for performance and commercial trust in East Africa.
+flex items-center justify-between pb-6 border-b border-zinc-805 border-zinc-800
+w-full h-full object-cover grayscale contrast-115 brightness-50
+Kenya Regional Deployment Phase - Verified
+max-w-7xl mx-auto px-6 md:px-12 text-left space-y-12
+flex flex-col md:flex-row items-start md:items-end justify-between gap-6 pb-6 border-b border-zinc-905 border-zinc-900
+grid grid-cols-1 md:grid-cols-2 gap-8 pt-6
+w-12 h-12 rounded-2xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center
+To empower organizations, developers, hospitality brands, and homeowners across East Africa by planning, design-mapping, and executing exceptional athletic platforms configured for absolute durability, flawless human biomechanics, and lifetime customer satisfaction.
+• 24hr Field Dispatch Response
+s most trusted fitness solutions partner—acknowledged by property developers, hospitality boards, elite athletes, and architects as the sovereign reference design and hardware standard for elite performance health and space planning.
+• Certified Regional Sourcing Hub
+max-w-7xl mx-auto px-6 md:px-12 text-left space-y-16
+grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 pt-6
+We reject standard transactional logistics in favor of institutional, structured advisory pathways designed to eliminate facility risk.
+p-6 bg-zinc-900/60 border border-zinc-850 rounded-3xl space-y-3
+All machinery has high-tension cables and bearing systems checked before dispatch. Our technical assurance is regional-leading.
+We own a full-time staff of certified layout engineers, spatial architects, and biomechanical advisors. We analyze peak user volume, weight loads, and ventilation flows rather than copy-pasting layouts.
+We never utilize sub-contracted hands. Our in-house technical team understands exact torque measurements, high-tension wire alignments, and anti-vibration rubber offsets down to the millimeter.
+We exclusively source premium platforms tested for 12 hours of daily continuous operation, back-stopped by military-grade frame guarantees and electrostatic powder coatings.
+Our maintenance specialists conduct site sweeps, supply authentic hardware alignments, and store critical spares dynamically inside regional depots to limit downtime.
+From complex high-rise wellness environments to personal home gyms and bespoke wellness escapes, we configure each room for safety, visual flow, and anatomical comfort.
+Our transport network routes projects safely across Nairobi, Mombasa, Kisumu, Nakuru, Eldoret, and into Kampala and Dar es Salaam with absolute tracking.
+We integrate smart tracking and digital feedback telemetry options within our cardio stacks, bringing high-end Equinox and Technogym standards to local operators.
+p-8 bg-zinc-900/40 border border-zinc-855 rounded-3xl hover:border-amber-500/10 transition-all duration-300 text-left space-y-3
+We map elite guest experiences with silent cardio drives and compact biomechanical footprints tailored exclusively for boutique lodgings, coastal resorts, and 5-star hotel towers.
+Savage durability profiles built to sustain non-stop heavy traffic cycles. We spec industrial strength racks, modular cable cages, and wear-resistant polyurethane.
+We elevate physical health parameters in workplace environments. Featuring quiet, beautiful curved runners and ergonomic self-generating power setups.
+Rugged structural frameworks keeping academic campus gyms safe, organized, and optimized for explosive youth sports development.
+Multi-tenant setups engineered to amplify structural asset value, with clear planning grids, minimal ambient noise bleed, and long lifecycle guarantees.
+Sovereign-level installations inside regional administrative headquarters and professional security outposts, built for raw output, durability, and physical testing.
+High-end luxury layouts engineered in private Runda or Karen residences. Merging top-grade biomechanics, matte-metal coatings, and elegant, floor-integrated turf tracks.
+absolute inset-0 bg-gradient-to-t from-zinc-900 via-transparent to-transparent pointer-events-none
+p-6 space-y-3 flex-grow flex flex-col justify-between
+flex flex-col md:flex-row items-start md:items-end justify-between gap-6 pb-6 border-b border-zinc-905 border-zinc-900 mb-16
+bg-zinc-905 bg-zinc-900/40 border-zinc-900 text-zinc-500 hover:text-zinc-350
+flex items-center justify-between pb-6 border-b border-zinc-808 border-zinc-800
+p-4 bg-zinc-950/80 border border-zinc-850 rounded-2xl flex items-center gap-4
+w-2.5 h-2.5 rounded-full bg-amber-500 shrink-0
+Estimated Stage Duration: Dynamic tracking depending on target space volume parameters.
+A pristine gymnasium layout is worthless without highly technical minds in the assembly uniform. Our core pride resides inside our in-house technicians, certified field assembly engineers, custom CAD space planning draftsmen, and dedicated client service coordinators.
+By maintaining a direct-hire policy—completely rejecting generic third-party labor pools—we possess absolute control over assembly torque calibrations, safety line clearances, cable line offsets, and customer service delivery. Our team has installed over one-thousand high-grade devices with zero-tolerance mechanical slippage history.
+A passionate technician aligning high-gauge steel columns
+absolute inset-x-0 bottom-0 bg-gradient-to-t from-zinc-950 to-transparent p-6 text-left space-y-2
+Equipment is static, but dynamic integrity is achieved purely through precise human hand assembly.
+grid grid-cols-2 md:grid-cols-5 gap-4 pt-6
+grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6 pt-6
+Forging spatial standards in East Africa since 2011
+Bespoke setups fully operational and optimized
+Premium heavy-gauge setups meticulously assembled
+Powering setups across Kenya, Uganda, and Tanzania
+The strategic blueprint supplier of leading developers
+grid grid-cols-1 lg:grid-cols-3 gap-8 pt-6
+Fitness Solutions delivered absolute clarity from the early CAD mapping phases right up to our active guest launch. Their installation specialists worked alongside our interior team to isolate acoustic flooring, ensuring zero vibration bleed into the luxury suites below. Their preventative maintenance support continues to protect our five-star spatial investment.
+When designing our high-rise wellness platform, heavy slab load tolerances were a major concern. Fitness Solutions did not try to push basic packages—their engineers verified subfloor ratings, designed custom spatial corridors, and configured quiet self-powered runners to keep power output at absolute zero. They are multi-disciplinary experts.
+Commercial gyms run on non-stop uptime. If our heavy dumbbell towers or custom cable pulley lines sit broken, we lose members instantly. Fitness Solutions maintains a deep pool of immediate replacement parts inside Nairobi ready to ship to our site within hours. Their SLA technical reliability is completely standard-setting.
+Elite luxury wellness temple design
+absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/90 to-zinc-950 pointer-events-none
+max-w-7xl mx-auto px-6 md:px-12 relative z-10 w-full text-left grid grid-cols-1 lg:grid-cols-12 gap-12 items-center
+Whether you are mapping a boutique apartment gym, hotel wellness corridor, heavy-traffic commercial studio, school fitness field, or bespoke home gym, our multi-disciplinary engineering coordinators are standing by to execute your vision.
+Your inquiry is logged instantly and routed directly to a senior structural consultant.
+Zero generic parts. Complete technical compliance records included with every hardware delivery.
+Our Dedicated Contact Page is Waiting
+Connect directly with our Karen headquarters team. Our architectural design draftsmen, equipment technicians, and maintenance planners are ready to receive your parameters.
+w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0
+• ASSIGNED CO-ORDINATOR ASSISTANCE ACTIVE •
+Quiet drive low-db sound dampening
+Custom leather and frame finishes
+Heavy duty, high-traffic athletic complexes built to maximize customer retention and spatial monetization.
+Zoned walkway structural safety flow
+Exceptional luxury wellness spaces designed to elevate the guest hospitality experience to international gold standards.
+Cardio machinery with premium digital integrations
+Eco-friendly green generator self-charging lines
+Preventative rapid response SLA coverage
+Value-multiplying fitness spaces built for compound asset valuation and prestigious community attraction.
+Student athletic and conditioning spaces constructed to promote structural safety and high biomechanical alignment.
+Anti-impact mechanical weight shroud guards
+Group training customizable visual rig configurations
+Long-term structural lifetime frame guarantees
+Forward-thinking mental and physical recovery zones designed to elevate employee vitality and peak team productivity.
+Recovery and physical massage zone options
+Smart user check-in system configurations
+What types of gym equipment do you sell?
+Do you sell both new and refurbished equipment?
+Yes, we cater to varying development scale layouts. We offer brand-new tier-one equipment and factory-certified refurbished options. Each refurbished unit undergoes exhaustive mechanical and telemetry stress-testing, and comes backed by an institutional warranty to ensure long-term peace of mind.
+Do you offer assembly and installation?
+Absolutely. We do not outsource assembly to casual third-party workers. Our full-time, factory-certified local technician team provides meticulous layout setup, precise hardware torque calibration, cable tensioning, and dynamic safety orientation for you and your staff.
+Most of our new products feature lifetime main structural frames, alongside multiple years for motors, electronic components, and wear parts under manufacturer guarantees. Refurbished assemblies carry our strict regional dealer warranty, with flexible extended service SLA packages available.
+How long does shipping and delivery take?
+Typical transit and commissioning for in-stock regional warehouse items take 3 to 7 business days. Custom-manufactured international configurations, bespoke frame finishes, or complex commercial layouts requiring maritime freight take between 8 to 12 weeks of structured end-to-end management.
+What payment methods do you accept?
+Do you offer financing or leasing?
+Yes. We offer flexible corporate financing and structured equipment leasing arrangements specifically designed for premier hotel developments, commercial gym start-ups, and corporate wellness platforms to balance your capital expenditures.
+Can I get a quote for bulk or commercial purchases?
+Absolutely. We specialize in complete, comprehensive turnkey facility fit-outs. Contact our corporate advisory team to obtain a fully itemized blueprint proposal with tiered institutional volume pricing, complete weight logs, and spatial mapping.
+Yes. We maintain competitive sourcing channels. We price-match qualifying authorized local dealer competitors on identical, authentic factory stock products, provided authentic quotes and equivalent warranty terms are presented.
+Can you customize or configure equipment for my gym?
+Do you provide maintenance and service plans?
+Yes, our commitment begins at installation. We offer customized Preventive Maintenance SLAs featuring scheduled monthly technician check-ups, diagnostic calibrations, moving part lubrications, and direct access to East Africa
+Are there safety and compliance certifications for your equipment?
+Do you have recommended space planning or gym design services?
+Spatial optimization is our signature capability. We offer professional 3D CAD modeling, 2D floor plans, electrical routing blueprints, and acoustic isolation assessments to define a cohesive, elite athletic environment before a single brick is laid.
+Operations Director, High-End Nairobi Resort Group
+We required a flawless, international-standard fitness club overlooking our gardens. Fitness Solutions did not try to sell us generic equipment bundles. They redrafted our CAD, solved our soundproofing issues, and installed absolute masterpiece lines. Our guests routinely praise the fitness experience as being superior to elite clubs in Europe.
+TESTIMONY STATUS // VERIFIED HOTEL PROJECT
+Lead Architect & Property Developer, Prime Capital Properties
+Partnering with Fitness Solutions during the blueprint phase saved us millions in structural corrections. They predicted dynamic floor vibration issues on our sixth floors and provided precision acoustic buffers. Their technician team is incredibly organized, highly professional, and behaves like our absolute peers.
+TESTIMONY STATUS // VERIFIED COMMERCIAL BUILDING
+Founder, Peak Performance Arenas Kenya
+In high-traffic commercial gym environments, hardware downtime means immediate revenue loss. The preventative SLA agreement we signed with Fitness Solutions has kept our member retention levels exceptionally high. If a cable requires tensioning, their dispatcher is physically on our floor within hours. Exceptional trust.
+TESTIMONY STATUS // VERIFIED RETAIL GYM
+Client Meeting Luxury Design Session
+ESTABLISHED 2011 // THE PARTNERSHIP CONDUIT
+Gym Equipment Suppliers in Nairobi.
+s premier gym equipment suppliers. Whether you are planning a premium home gym, hotel fitness center, corporate wellness suite, school facilities, or commercial project, we are ready to assist.
+Before we quote or manufacture single items, our advisory board aligns completely with your physical structure
+p-4 bg-zinc-900/50 border border-zinc-855 rounded-2xl flex flex-col justify-between
+We design custom biomechanical solutions rather than forcing catalog equipment bundles. The result is total integration, higher safety, and zero wasted corporate investment.
+PLANNING ROOM // DESIGN STUDIO NAIROBI
+flex flex-col md:flex-row items-start md:items-end justify-between gap-6 pb-6 border-b border-zinc-900
+Choose Your Preferred Way To Reach Us
+grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 pt-6
+w-12 h-12 rounded-2xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-500 group-hover:bg-amber-500 group-hover:text-zinc-950 transition-colors
+Speak directly with a senior fitness engineering advisor for immediate coordination, site feasibility feedback, and scheduling.
+flex justify-between items-center text-zinc-300 pb-1
+Get rapid feedback, send space photographs, and receive micro equipment specifications directly inside your secure chat client.
+Submit comprehensive architectural plans or developer briefs directly to our administrative dispatch engine.
+Take three minutes to fill out our technical project alignment card. An executive fitness planner will review your parameters and respond inside 2 hours.
+p-6 bg-zinc-900/60 border border-zinc-850 rounded-3xl space-y-4
+No marketing loops or unsolicited lists
+Direct access to physical design center
+w-16 h-16 rounded-full bg-amber-500/10 border border-amber-500/40 flex items-center justify-center mx-auto text-amber-500
+Thank you for detailing your project. Your advisor has been allocated.
+A registered Fitness Solutions workspace planner will reach out to you within 2 business hours via
+pt-6 flex flex-col sm:flex-row justify-center gap-4
+To be custom-mapped after advisory call
+Key Objectives, Space Size, or Constraints
+grid grid-cols-1 lg:grid-cols-12 gap-8 items-start pt-6
+flex items-center gap-3 p-3 bg-zinc-950 border border-zinc-850 rounded-xl
+pt-6 border-t border-zinc-800 flex flex-col sm:flex-row gap-4 items-center justify-between
+SLA BACKED // SECURED SHIPMENT READY
+absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/40 to-transparent flex flex-col justify-end p-6 text-left
+Elite property developers, resort chains, and school boards cannot gamble on amateur equipment suppliers. We build institutional trust through clinical technical executions.
+All hardware is sourced from double-cured electrostatic powder coater lines. We back our frames with absolute commercial lifetime guarantees, designed for heavy institutional usage.
+We perform 100% in-house calibration. Every cable is double-tension checked, every frame bolted to floor thresholds, and every structural sound isolator tested to assure safe performance.
+Whether calculating biomechanical motion curves or spatial routing density, we provide deep, unvarnished guidance calculated to save layout space and material expenses.
+Our preventive support schedules prevent premature wear. We warehouse Kenya
+Your project receives protective transport dispatch logistics all the way from port clearance directly to your regional facility door in Nairobi, Nakuru, Eldoret, or Mombasa.
+No forced bundles. We curate only the specific biomechanical cables, free weights, cardiocycle lines, and rubber densities that serve your targeted physical outcomes.
+grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch pt-6
+w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-500 shrink-0
+Suite 12B, Ground Floor, Rhapta Heights,
+Rhapta Road, Westlands, Nairobi, Kenya
+Monday — Friday: 8:00 AM — 5:30 PM
+Sunday & Public Holidays: By appointment only
+absolute inset-0 z-0 bg-zinc-950 opacity-40 mix-blend-luminosity
+absolute inset-x-0 top-1/4 h-0.5 bg-zinc-900/60 rotate-12
+absolute inset-x-0 top-1/2 h-0.5 bg-zinc-900/60 -rotate-6
+absolute inset-y-0 left-1/3 w-0.5 bg-zinc-900/60
+absolute inset-y-0 left-2/3 w-0.5 bg-zinc-900/60
+w-3 h-3 rounded-full bg-amber-500 animate-ping absolute
+w-3 h-3 rounded-full bg-amber-500 relative border-2 border-zinc-950
+RHAPTA HEIGHTS // DESIGN HOUSE
+relative z-10 p-8 space-y-4 text-left
+Rhapta Heights is located in Westlands along Rhapta Road, approximately 500 meters past the Rhapta Square shopping block. Our ground-floor physical showroom and material specification deck offers secure customer parking, complete security checks, and is highly accessible.
+relative z-10 p-6 bg-gradient-to-t from-zinc-950 to-transparent flex flex-wrap gap-4 items-center justify-between
+Nairobi Westlands GPS Coords: -1.2612, 36.7972
+border border-zinc-855 rounded-2xl bg-zinc-900/35 overflow-hidden transition-all duration-300
+w-8 h-8 rounded-full border border-zinc-800 flex items-center justify-center text-amber-500 shrink-0
+relative w-full py-32 px-6 md:px-12 overflow-hidden border-b border-zinc-900 bg-gradient-to-b from-zinc-950 to-zinc-900
+Absolute Sovereign Fitness Escape Sunset
+absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/70 to-zinc-950/20
+max-w-4xl mx-auto relative z-10 text-center space-y-10
+COVENANT FINALE // LAUNCH TODAY
+Speak with our senior design team today. Let us compile detailed, biomechanically customized plan layout and transparent equipment quotation drafts tailored entirely to your goals, space, users, and budget envelope.
+flex flex-wrap justify-center gap-4 pt-6
+absolute top-0 right-0 w-32 h-32 bg-emerald-500/10 rounded-full filter blur-2xl pointer-events-none
+flex items-center justify-between border-b border-zinc-900 pb-3
+w-10 h-10 rounded-full bg-emerald-500/10 flex items-center justify-center text-emerald-500
+absolute right-0 bottom-0 w-2.5 h-2.5 rounded-full bg-emerald-500 border-2 border-zinc-950 animate-pulse
+Connect directly with our lead spatial designer & equipment advisor to discuss your architectural or equipment specifications.
+p-3 bg-zinc-900/40 border border-zinc-900 rounded-xl space-y-1.5
+bg-zinc-900 text-zinc-400 hover:text-white border border-zinc-800
+absolute -top-1 -right-1 flex h-3 w-3
+animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75
+relative inline-flex rounded-full h-3 w-3 bg-zinc-950
+s leading supplier of premium gym equipment and turnkey physical wellness facilities. Specializing in commercial gym design, home gym design, hotel health centers, and predictive fitness equipment maintenance in Nairobi, Mombasa, and East Africa.
+Fitness Solutions Kenya | Premium Gym & Fitness Equipment Kenya
+Buy premium fitness equipment in Kenya. Fitness Solutions is East Africa
+Fitness Facility Solutions & Gym Installation Kenya | Gym Design
+Professional fitness facility solutions and gym installation in Kenya. Complete 2D/3D gym design, professional spacing, and expert planning for commercial centers.
+Commercial Gym Projects & Installations Kenya | Portfolio
+Explore our portfolio of completed commercial gym installations and fitness facility projects in Kenya. Certified hotel fit-outs and residential wellness designs.
+Gym Equipment Suppliers Kenya | Commercial Fitness Equipment
+Top fitness & gym equipment suppliers in Kenya. Explore our premium commercial fitness equipment catalog including cardio, strength, and customized stacks.
+About Us | Fitness Solutions & Equipment Company Kenya
+The premier fitness equipment company in Kenya. We deliver premium workspace solutions, curated international gym brands, and expert consultancy across East Africa.
+Contact Us | Gym Equipment Suppliers Nairobi, Kenya
+s premier gym equipment suppliers. Request a custom quote for commercial or home gym installations, layout planning, and maintenance.

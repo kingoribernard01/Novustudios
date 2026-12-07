@@ -1,0 +1,130 @@
+forceFrameRate takes a positive int between 0 and 125, forcing frame rates higher than 125 fps is not supported
+change click focusin focusout input keydown keyup selectionchange
+focusout contextmenu dragend focusin keydown keyup mousedown mouseup selectionchange
+compositionend focusout keydown keypress keyup mousedown
+compositionstart focusout keydown keypress keyup mousedown
+compositionupdate focusout keydown keypress keyup mousedown
+beforetoggle cancel close invalid load scroll scrollend toggle
+max-w-7xl mx-auto px-6 md:px-12 flex justify-between items-center
+m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526
+M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z
+M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8
+M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1
+M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z
+M21.801 10A10 10 0 1 1 17 3.335
+M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z
+M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1
+M3 20a1 1 0 0 1-1-1v-1a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1Z
+M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z
+M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z
+M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z
+m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7
+M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0
+M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719
+M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z
+M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z
+M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z
+M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z
+M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z
+M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z
+M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2
+m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8
+M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0L15 15Zm0 0 7 7
+M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z
+relative min-h-screen flex items-center overflow-hidden bg-charcoal
+African Culinary Excellence in Modern Kitchen
+absolute inset-0 bg-gradient-to-r from-charcoal via-charcoal/70 to-transparent
+absolute inset-0 bg-gradient-to-t from-charcoal via-transparent to-transparent
+relative z-10 w-full max-w-7xl mx-auto px-6 md:px-12 pt-20
+inline-flex items-center gap-3 px-4 py-2 mb-10 border border-gold/30 bg-gold/5 backdrop-blur-md rounded-full animate-fade-in-up
+The premier catering college in Githurai, Kenya. We transform passion into professional mastery through 5-star industry training.
+w-10 h-10 rounded-full border-2 border-charcoal bg-zinc-800 flex items-center justify-center overflow-hidden
+absolute inset-0 bg-gold/20 blur-3xl rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-700
+w-full h-full rounded-full overflow-hidden transition-all duration-1000
+max-w-7xl mx-auto px-6 md:px-12 grid md:grid-cols-2 gap-20 items-center
+Sheraton Catering College is Githurai
+grid grid-cols-2 gap-8 border-t border-zinc-200 pt-8
+w-full h-full object-cover hover:scale-105 transition-transform duration-700
+absolute -bottom-6 -left-6 bg-white p-8 rounded-xl shadow-lg hidden md:block max-w-xs
+Master the art of large-scale culinary operations and industrial kitchen management.
+A deep dive into classical and modern culinary techniques for Michelin-star standards.
+From artisan breads to intricate patisserie, learn the science of the bake.
+Strategic leadership training for managing luxury hotel properties and resorts.
+Perfecting the guest journey through exceptional service and administration.
+Learn the nuances of fine dining service, mixology, and sommelier basics.
+Managing logistics and culinary execution for high-profile events and galas.
+Learn from mentors who have led kitchens in world-class 5-star establishments.
+80% of our curriculum is delivered in our professional, high-pressure training kitchens.
+Equipped with state-of-the-art Rational ovens, sous-vide tools, and industrial workstations.
+Our extensive industry network ensures our graduates land roles in top-tier hotels.
+Easily accessible campus with a professional atmosphere in the heart of the community.
+group p-10 bg-ivory border border-transparent hover:border-gold hover:bg-white rounded-3xl transition-all duration-500 shadow-sm hover:shadow-xl
+text-gold mb-8 group-hover:scale-110 transition-transform duration-500
+bg-charcoal p-10 rounded-3xl flex flex-col justify-center items-center text-center
+Need specialized training for your staff? We offer bespoke corporate programs.
+max-w-7xl mx-auto px-6 md:px-12 relative z-10
+inline-flex items-center gap-4 text-gold border-b border-gold/30 pb-2 cursor-pointer hover:gap-6 transition-all
+p-8 border border-white/10 rounded-2xl bg-white/5 backdrop-blur-sm hover:bg-white/10 transition-colors
+Pastry Chef, Villa Rosa Kempinski
+The hands-on training at Sheraton gave me the confidence to step into a 5-star kitchen. Their baking facilities are second to none in Nairobi.
+Beyond just cooking, I learned the business of hospitality. The instructors are true industry veterans who care about your career trajectory.
+max-w-4xl mx-auto px-6 relative z-10
+absolute -top-1 -right-1 text-gold opacity-30
+flex items-center justify-center gap-10 mt-14
+group relative h-4 w-4 flex items-center justify-center
+absolute inset-0 overflow-hidden pointer-events-none rounded-full
+text-zinc-300 text-lg md:text-xl max-w-2xl mx-auto mb-12
+Step into a world of opportunity. Begin your journey toward a professional catering and hospitality career today.
+flex flex-col sm:flex-row gap-6 justify-center
+Take the first step towards a global hospitality career. Fill out the form, and our admissions team will contact you within 24 hours.
+h-full flex flex-col items-center justify-center text-center animate-fade-in-up
+w-20 h-20 bg-green-500/10 text-green-500 rounded-full flex items-center justify-center mb-6
+Thank you for choosing Sheraton Catering College. Our dean of admissions will reach out to you shortly.
+w-full bg-zinc-800 border-none rounded-xl px-4 py-3 text-white placeholder-zinc-600 focus:ring-1 focus:ring-gold transition-all
+w-full bg-zinc-800 border-none rounded-xl px-4 py-3 text-white focus:ring-1 focus:ring-gold transition-all
+Tell us about your culinary dreams...
+Visit our campus in the heart of Githurai for a guided tour of our facilities and to speak with our career counselors.
+w-12 h-12 bg-white rounded-2xl flex items-center justify-center text-gold shadow-sm border border-zinc-100 flex-shrink-0 group-hover:scale-110 transition-transform duration-300
+Main Road, Githurai 45, Nairobi, Kenya
+Mon — Sat: 08:00 AM - 05:00 PM
+w-full h-full object-cover grayscale opacity-40
+absolute inset-0 flex items-center justify-center
+bg-white/95 backdrop-blur-md p-4 rounded-xl shadow-lg border border-zinc-100 flex items-center gap-3
+w-8 h-8 bg-gold rounded-full flex items-center justify-center text-white
+Have a specific question? Drop us a line.
+py-20 flex flex-col items-center justify-center text-center animate-fade-in-up
+w-16 h-16 bg-green-50 text-green-500 rounded-full flex items-center justify-center mb-4
+w-full bg-ivory border-none rounded-xl px-4 py-4 text-zinc-900 placeholder-zinc-400 focus:ring-1 focus:ring-gold transition-all
+bg-charcoal pt-24 pb-12 border-t border-white/5
+s premier institution for hospitality training. We cultivate the skills, passion, and discipline required to succeed in the world
+w-10 h-10 border border-white/10 rounded-full flex items-center justify-center text-white/50 hover:border-gold hover:text-gold hover:bg-gold/5 cursor-pointer transition-all duration-300
+pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6
+Sheraton Catering College. All Rights Reserved.
+is not defined as a global, which is required for file uploads.
+Update to Node 20 LTS or newer, or set
+t be safely passed as a path parameter
+Cannot iterate over a consumed stream, use
+Attempted to iterate over a response with no body
+expected header name to be a string
+Could not resolve authentication method. Expected the apiKey to be set. Or for the
+headers to be explicitly omitted
+AI Service: API Key is missing. Falling back to offline mode.
+Our Concierge is currently handling multiple guests. Please contact our Githurai campus directly for immediate assistance.
+Welcome to Sheraton Catering College. I am your culinary concierge. How may I assist you with your admissions today?
+t process that. Please try again.
+bg-charcoal p-6 flex justify-between items-center relative overflow-hidden
+absolute top-0 right-0 w-32 h-32 bg-gold/5 blur-3xl -mr-16 -mt-16
+flex items-center gap-4 relative z-10
+animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75
+relative inline-flex rounded-full h-2 w-2 bg-green-500
+flex-1 overflow-y-auto p-6 space-y-5 bg-ivory/50 scroll-smooth
+bg-white text-zinc-700 rounded-tl-none shadow-sm border border-zinc-100
+bg-white p-4 rounded-2xl rounded-tl-none border border-zinc-100 flex items-center gap-3 shadow-sm
+w-1.5 h-1.5 bg-gold/40 rounded-full animate-bounce
+p-5 bg-white border-t border-zinc-100 flex gap-3
+flex-1 bg-zinc-50 border-none rounded-full px-6 py-3.5 text-sm focus:ring-1 focus:ring-gold transition-all
+flex items-center gap-3 group cursor-pointer
+absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-700
+absolute inset-0 rounded-full border border-gold/20 animate-ping group-hover:opacity-0 transition-opacity
+relative z-20 group-hover:text-gold transition-colors duration-500 transform group-hover:rotate-12
+Could not find root element to mount to

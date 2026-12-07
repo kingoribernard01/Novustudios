@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brian Isaji Visual Storytelling Consultant</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none'%3E%3Cpath d='M50 5C25.1472 5 5 25.1472 5 50C5 74.8528 25.1472 95 50 95C74.8528 95 95 74.8528 95 50C95 25.1472 74.8528 5 50 5Z' stroke='%23D7B56D' stroke-width='2'/%3E%3Cpath d='M35 30V70' stroke='%23D7B56D' stroke-width='3' stroke-linecap='square'/%3E%3Cpath d='M35 30H52C62 30 62 50 52 50H35' stroke='%23D7B56D' stroke-width='3' stroke-linecap='square'/%3E%3Cpath d='M35 50H54C66 50 66 70 54 70H35' stroke='%23D7B56D' stroke-width='3' stroke-linecap='square'/%3E%3Cpath d='M72 30V70' stroke='%23D7B56D' stroke-width='3' stroke-linecap='square'/%3E%3C/svg%3E" type="image/svg+xml" />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              serif: ['"Playfair Display"', 'serif'],
+              sans: ['Montserrat', 'sans-serif'],
+            },
+            colors: {
+              primary: '#050505',    // Nearly black
+              secondary: '#121212',  // Dark gray for cards/sections
+              tertiary: '#1E1E1E',   // Slightly lighter for borders/inputs
+              accent: '#D7B56D',     // Gold
+              accentLight: '#E5C985',
+              charcoal: '#0A0A0A',
+            },
+            animation: {
+              'fade-in': 'fadeIn 1s ease-out forwards',
+              'slide-up': 'slideUp 0.8s ease-out forwards',
+              'scroll-left': 'scrollLeft 40s linear infinite',
+              'scroll-right': 'scrollRight 40s linear infinite',
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+              slideUp: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              scrollLeft: {
+                '0%': { transform: 'translateX(0)' },
+                '100%': { transform: 'translateX(-50%)' },
+              },
+              scrollRight: {
+                '0%': { transform: 'translateX(-50%)' },
+                '100%': { transform: 'translateX(0)' },
+              }
+            },
+          }
+        }
+      }
+    </script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        background-color: #050505;
+        color: #E5E5E5;
+      }
+      ::selection {
+        background-color: #D7B56D;
+        color: #000;
+      }
+    </style>
+
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.556.0",
+    "clsx": "https://cdn.jsdelivr.net/npm/clsx@2.1.1/+esm",
+    "tailwind-merge": "https://cdn.jsdelivr.net/npm/tailwind-merge@2.3.0/+esm"
+  }
+}
+</script>
+  <script type="module" crossorigin src="/assets/index-YcY2qGYz.js"></script>
+</head>
+  <body class="font-sans antialiased selection:bg-accent selection:text-black">
+    <div id="root"></div>
+  </body>
+</html>

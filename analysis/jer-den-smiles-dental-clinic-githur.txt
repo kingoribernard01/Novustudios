@@ -1,0 +1,99 @@
+forceFrameRate takes a positive int between 0 and 125, forcing frame rates higher than 125 fps is not supported
+change click focusin focusout input keydown keyup selectionchange
+focusout contextmenu dragend focusin keydown keyup mousedown mouseup selectionchange
+compositionend focusout keydown keypress keyup mousedown
+compositionstart focusout keydown keypress keyup mousedown
+compositionupdate focusout keydown keypress keyup mousedown
+beforetoggle cancel close invalid load scroll scrollend toggle
+container mx-auto px-6 flex justify-between items-center
+absolute bottom-0 left-0 w-0 h-0.5 bg-sky-600 transition-all duration-300 group-hover:w-full
+w-6 h-5 relative flex flex-col justify-between
+container mx-auto px-6 py-8 flex flex-col space-y-6 text-center
+JerDen Smiles Dental Clinic atmosphere
+w-full h-full object-cover object-center animate-scale-in
+absolute inset-0 bg-gradient-to-r from-white via-white/95 to-white/10 lg:from-white lg:via-white/90 lg:to-transparent
+container mx-auto px-6 relative z-10 pt-20 pb-12
+text-base md:text-lg text-gray-600 mb-8 leading-relaxed max-w-xl animate-fade-in-up delay-200 opacity-0
+JerDen Smiles Dental Clinic provides professional, accessible dental care. From Scaling and Whitening to Braces and Root Canals, we focus on your complete oral health at Githu Complex.
+flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mb-10 animate-fade-in-up delay-300 opacity-0
+relative z-10 flex items-center justify-center
+flex items-center gap-4 animate-fade-in-up delay-500 opacity-0
+w-8 h-8 rounded-full border-2 border-white shadow-sm object-cover
+M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z
+container mx-auto px-6 relative z-10
+space-y-6 text-gray-600 text-lg leading-relaxed mb-12
+JerDen Smiles KE Dental Clinic is a trusted dental provider located at Githu Complex in Githurai 45. We focus on providing high-quality, accessible oral health services to the local community, ranging from general check-ups to advanced cosmetic procedures.
+p-6 bg-gray-50 rounded-3xl border border-gray-100
+w-10 h-10 bg-sky-600 text-white rounded-xl flex items-center justify-center mb-4 shadow-lg shadow-sky-200
+To eliminate oral health issues in Githurai through affordable, effective, and modern dental solutions.
+M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z
+A painless experience and a brilliant smile, every time you visit any of our Githurai locations.
+absolute inset-0 bg-gradient-to-t from-sky-900/40 to-transparent opacity-60
+absolute -top-10 -right-10 w-40 h-40 bg-sky-100 rounded-full -z-0 blur-2xl opacity-60
+py-24 bg-white relative overflow-hidden border-t border-gray-50
+flex flex-col lg:flex-row items-center gap-16 lg:gap-24
+Dr. Daniel Kago Kamau - Lead Dentist
+absolute inset-0 bg-gradient-to-t from-sky-900/40 to-transparent
+absolute -top-6 -left-6 w-32 h-32 bg-sky-100 rounded-full -z-0 blur-2xl opacity-60
+Treating the person, not just the tooth.
+mt-2 h-0.5 w-12 bg-sky-400 mx-auto
+space-y-6 text-gray-600 text-lg leading-relaxed mb-10
+With extensive clinical experience within the
+network, Dr. Daniel brings a specialized focus on painless restorative procedures and cosmetic dentistry to Githurai 45. His calm demeanor and precision have made him a favorite among patients with dental anxiety.
+I believe dental care should be accessible, educational, and absolutely comfortable. My goal is to empower my neighbors in Githurai with the knowledge and treatments they need to maintain oral health for a lifetime.
+w-12 h-12 bg-white shadow-md rounded-2xl flex items-center justify-center text-sky-600 border border-gray-50
+M22 11.08V12a10 10 0 1 1-5.93-9.14
+Expert plaque removal and scaling for a fresh, healthy, and clean mouth.
+M7 12V3c0-1 1-2 2-2h6c1 0 2 1 2 2v9
+Advanced cosmetic whitening procedures to give you a bright, confident JerDen smile.
+Professional alignment solutions for adults and children using the latest orthodontic techniques.
+M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2
+High-quality restorative treatments to save problematic teeth and eliminate pain.
+Safe, painless extraction of damaged or problematic teeth in a sterile environment.
+M13 11c0 2.21-1.79 4-4 4s-4-1.79-4-4
+Comprehensive oral health assessments and general dentistry for all ages.
+flex flex-col md:flex-row md:items-end justify-between mb-20 gap-8
+We specialize in scaling, cosmetic procedures, and general dentistry to ensure accessible oral health in Githurai.
+grid md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12
+w-12 h-12 bg-white rounded-xl shadow flex items-center justify-center shrink-0 text-sky-600
+M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z
+Our multiple locations across Githurai 45 make it easy for you to walk in and get served without long delays.
+M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z
+JerDen Smiles offers competitive pricing for teeth whitening and braces, ensuring cost isn
+text-center max-w-3xl mx-auto mb-20 animate-fade-in-up
+JerDen Smiles is committed to making dental care accessible. Find us at several convenient spots within Githurai for quick consultations and treatments.
+grid sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto
+M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z
+The most gentle dental experience I have ever had! Dr. Daniel was very professional and explained everything clearly.
+My kids actually look forward to their dental visits now. The pediatric team is amazing and very patient.
+Had an emergency toothache and they fit me in within an hour. Excellent service and very affordable too.
+bg-gray-50 p-8 rounded-3xl border border-gray-100 relative shadow-sm hover:shadow-md transition-shadow
+M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z
+absolute -top-4 -right-4 text-sky-200 opacity-20
+py-24 lg:py-32 bg-white relative overflow-hidden
+absolute top-0 right-0 w-96 h-96 bg-sky-50 rounded-full blur-3xl opacity-50 -mr-48 -mt-48
+absolute bottom-0 left-0 w-96 h-96 bg-emerald-50 rounded-full blur-3xl opacity-30 -ml-48 -mb-48
+w-2 h-2 rounded-full bg-sky-500 mr-2 animate-pulse
+text-gray-500 text-lg mb-12 max-w-md leading-relaxed
+re located in the heart of Githurai 45 at Githu Complex. Walk in or book ahead for premium dental care.
+w-14 h-14 bg-sky-50 text-sky-600 rounded-2xl flex items-center justify-center shrink-0 group-hover:bg-sky-600 group-hover:text-white transition-colors duration-300
+M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z
+w-14 h-14 bg-emerald-50 text-emerald-600 rounded-2xl flex items-center justify-center shrink-0 group-hover:bg-emerald-600 group-hover:text-white transition-colors duration-300
+absolute top-0 right-0 w-32 h-32 bg-sky-500/10 rounded-full blur-2xl group-hover:bg-sky-500/20 transition-colors
+flex justify-between items-center py-2 border-b border-white/5
+w-24 h-24 bg-emerald-50 text-emerald-500 rounded-full flex items-center justify-center mb-8 animate-bounce
+text-gray-500 text-lg max-w-xs mx-auto mb-10 leading-relaxed
+ve received your request. One of our specialists will call you shortly to confirm.
+Fill in your details for a same-day appointment callback.
+Tell us about any specific pain or requirements...
+absolute inset-0 flex items-center justify-center
+w-6 h-6 border-4 border-white/30 border-t-white rounded-full animate-spin
+🔒 Your data is secure and confidential
+JerDen Smiles KE Dental Clinic is your neighborhood provider for professional Scaling, Whitening, Braces, and General Dentistry in Githurai 45.
+Githu Complex, Opp. Cooperative Bank, Nairobi
+pt-8 border-t border-gray-100 flex flex-col md:flex-row justify-between items-center text-sm text-gray-400
+JerDen Smiles KE. All rights reserved.
+fixed bottom-6 right-6 md:hidden z-40
+bg-sky-600 text-white p-4 rounded-full shadow-lg flex items-center justify-center hover:bg-sky-700 transition-colors
+M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2
+Could not find root element to mount to

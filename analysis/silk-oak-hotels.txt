@@ -1,0 +1,115 @@
+forceFrameRate takes a positive int between 0 and 125, forcing frame rates higher than 125 fps is not supported
+change click focusin focusout input keydown keyup selectionchange
+focusout contextmenu dragend focusin keydown keyup mousedown mouseup selectionchange
+compositionend focusout keydown keypress keyup mousedown
+compositionstart focusout keydown keypress keyup mousedown
+compositionupdate focusout keydown keypress keyup mousedown
+beforetoggle cancel close invalid load scroll scrollend toggle
+M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2
+M21.801 10A10 10 0 1 1 17 3.335
+M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z
+M5.116 4.104A1 1 0 0 1 6.11 3h11.78a1 1 0 0 1 .994 1.105L17.19 20.21A2 2 0 0 1 15.2 22H8.8a2 2 0 0 1-2-1.79z
+M6 12a5 5 0 0 1 6 0 5 5 0 0 0 6 0
+M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20
+M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z
+m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7
+M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0
+M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719
+M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384
+M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z
+M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z
+M10 14.66v1.626a2 2 0 0 1-.976 1.696A5 5 0 0 0 7 21.978
+M14 14.66v1.626a2 2 0 0 0 .976 1.696A5 5 0 0 1 17 21.978
+M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z
+M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z
+absolute inset-0 w-full h-full overflow-hidden
+w-full h-full object-cover object-center animate-slow-zoom
+absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-transparent
+absolute inset-0 bg-gradient-to-t from-charcoal-900/90 via-transparent to-black/30
+relative z-10 text-left text-white pt-32 md:pt-48 px-4 max-w-5xl mx-auto md:ml-0 animate-fade-in-up
+inline-flex items-center space-x-2 py-1 px-4 border border-white/20 rounded-full bg-white/5 backdrop-blur-md mb-6 shadow-lg
+w-2 h-2 rounded-full bg-gold-500 animate-pulse
+Comfort, Style & Hospitality Across Nairobi.
+Experience modern rooms, great dining, entertainment and unmatched service.
+flex flex-col sm:flex-row items-center space-y-4 sm:space-y-0 sm:space-x-6
+relative z-10 uppercase tracking-widest text-sm flex items-center justify-center
+w-4 h-4 mr-2 group-hover:text-gold-600 transition-colors
+container mx-auto px-4 md:px-8 flex items-center justify-between
+flex items-center gap-3 cursor-pointer group
+hidden lg:flex items-center space-x-1 bg-white/5 rounded-full px-2 py-1 backdrop-blur-sm border border-white/10
+w-8 h-8 rounded-full bg-white/10 flex items-center justify-center mr-3 group-hover:bg-gold-500 transition-colors duration-300
+lg:hidden text-white p-2 hover:text-gold-400 transition-transform active:scale-90
+container mx-auto h-full flex items-center relative px-4 md:px-8
+w-20 h-20 rounded-full bg-beige-50 flex items-center justify-center mb-6 group-hover:bg-gold-500 transition-colors duration-500 border border-gold-100 group-hover:border-gold-500
+w-8 h-8 text-charcoal-800 group-hover:text-white transition-colors duration-500
+group h-full bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 flex flex-col border border-gray-100
+absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-all duration-500 z-10
+w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110
+flex items-center group/item hover:text-gold-600 transition-colors
+w-8 h-8 rounded-full bg-beige-100 flex items-center justify-center mr-3 group-hover/item:bg-gold-500 transition-colors
+absolute top-0 right-0 -mt-8 -mr-8 w-24 h-24 bg-gold-50 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500 blur-xl
+w-14 h-14 rounded-lg bg-beige-50 text-gold-600 flex items-center justify-center mb-6 group-hover:bg-gold-500 group-hover:text-white transition-colors duration-500 relative z-10
+absolute top-0 right-0 left-0 flex justify-center -mt-4
+absolute inset-0 z-20 bg-white/95 backdrop-blur-md flex flex-col items-center justify-center rounded-xl animate-fade-in-up border border-green-100 shadow-lg
+w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-4
+We are opening WhatsApp to finalize your request.
+This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
+absolute inset-0 bg-charcoal-900/80 backdrop-blur-sm transition-opacity
+relative bg-white w-full max-w-lg rounded-2xl shadow-2xl overflow-hidden animate-fade-in-up
+bg-charcoal-900 text-white p-6 flex items-center justify-between
+text-gold-400 text-xs uppercase tracking-widest mt-1
+p-2 bg-white/10 hover:bg-white/20 rounded-full transition-colors
+absolute inset-0 z-20 bg-white/95 backdrop-blur-md flex flex-col items-center justify-center animate-fade-in-up
+py-24 md:py-32 container mx-auto px-4 md:px-8
+max-w-4xl mx-auto text-center mb-20 relative
+“Silk Oak Hotels brings together
+across three prime Nairobi locations.”
+grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto
+py-24 md:py-32 bg-white relative overflow-hidden
+container mx-auto px-4 md:px-8 relative z-10
+Strategically located across Nairobi for your convenience. Choose the branch nearest to you.
+grid grid-cols-1 md:grid-cols-3 gap-8 max-w-7xl mx-auto
+absolute inset-0 opacity-5 pattern-dots pointer-events-none
+We believe that true luxury lies in the details. Every aspect of your stay is curated for absolute comfort.
+grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto
+Spacious, impeccably designed rooms featuring premium bedding and modern decor for rest.
+A sophisticated atmosphere to unwind with premium drinks, cocktails, and great company.
+Stay connected seamlessly with our complimentary enterprise-grade internet access.
+24/7 guarded parking facilities to ensure peace of mind for you and your vehicle.
+Challenge friends to a game in our dedicated entertainment area.
+Catch all the live football action and major sporting events on large HD screens.
+Rejuvenate your senses with our professional spa treatments and wellness services.
+Versatile venues equipped for conferences, meetings, and private celebrations.
+py-24 md:py-32 bg-charcoal-900 text-white overflow-hidden
+A glimpse into the Silk Oak lifestyle.
+relative h-full overflow-hidden rounded-xl group cursor-pointer border border-white/5 shadow-2xl
+absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all duration-500 z-10
+w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-1000
+text-gold-400 text-sm tracking-widest uppercase mt-2
+relative h-full overflow-hidden rounded-xl group cursor-pointer border border-white/5 shadow-xl
+Choose the perfect stay for your needs. We offer flexible options for every traveler.
+grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto items-center
+py-24 md:py-32 bg-charcoal-900 relative overflow-hidden
+w-full h-full object-cover filter grayscale contrast-150
+absolute inset-0 bg-gradient-to-r from-charcoal-950 via-charcoal-900/95 to-charcoal-900/90
+max-w-6xl mx-auto bg-white/5 backdrop-blur-lg rounded-3xl overflow-hidden shadow-2xl border border-white/10 flex flex-col lg:flex-row
+p-10 md:p-14 lg:w-5/12 flex flex-col relative
+relative z-10 h-full flex flex-col
+Whether you have a question about our features, pricing, need a demo, or anything else, our team is ready to answer all your questions.
+w-12 h-12 rounded-lg bg-gold-500/10 border border-gold-500/20 flex items-center justify-center mr-5 group-hover:bg-gold-500 transition-colors duration-300 flex-shrink-0
+flex items-center text-sm text-gray-300 gap-6
+p-10 md:p-14 lg:w-7/12 bg-white relative
+Fill out the form below and we
+bg-charcoal-950 text-white pt-24 pb-12 border-t border-white/5 relative overflow-hidden
+absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-white/5 to-transparent pointer-events-none
+grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-20
+Experience the perfect blend of luxury and comfort in the heart of Nairobi. Modern amenities, professional service, and a warm atmosphere await you.
+w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:bg-gold-500 hover:text-white transition-all duration-300 group
+w-5 h-5 transform group-hover:scale-110 transition-transform
+w-1.5 h-1.5 bg-gold-500 rounded-full mr-2 opacity-0 hover:opacity-100 transition-opacity
+Subscribe to receive exclusive offers and news.
+w-full bg-white/5 border border-white/10 rounded-lg py-3 px-4 text-white placeholder:text-gray-500 focus:outline-none focus:border-gold-500 transition-colors
+pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500
+© 2025 Silk Oak Hotels. All Rights Reserved.
+flex items-center space-x-6 mt-4 md:mt-0
+Could not find root element to mount to

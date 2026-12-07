@@ -1,0 +1,203 @@
+forceFrameRate takes a positive int between 0 and 125, forcing frame rates higher than 125 fps is not supported
+change click focusin focusout input keydown keyup selectionchange
+focusout contextmenu dragend focusin keydown keyup mousedown mouseup selectionchange
+compositionend focusout keydown keypress keyup mousedown
+compositionstart focusout keydown keypress keyup mousedown
+compositionupdate focusout keydown keypress keyup mousedown
+beforetoggle cancel close invalid load scroll scrollend toggle
+To provide accessible, affordable, and practical education that equips learners with relevant business and technology skills aligned with today’s professional demands.
+To be a leading business and ICT training institution recognized for producing competent, career-ready graduates in a dynamic, developing economy.
+Maryann Complex next to Equity Bank, off Sports View Hotel junction, Kasarani, Nairobi.
+Registered by the Ministry of Higher Education • KNEC Exam Center
+We uphold high academic and professional standards.
+Skills are taught with real-world application in mind.
+Education that remains affordable and inclusive.
+Honest instruction, ethical operations, and accountability.
+Learner growth and employability come first.
+Business Management, Human Resource Management, Sales & Marketing, Supply Chain Management.
+CPA, ATD, and career-oriented accounting pathways for future financial experts.
+Web Design, Programming, Data Analysis, ICDL, and comprehensive Computer Packages.
+English, Kiswahili, French, Spanish, German - taught by expert linguists.
+Computerized Secretarial Studies and Front Office Operations to keep businesses running.
+Gladpoint provided me with the practical skills that helped me land my first job within 3 months of graduation. The instructors are incredibly supportive.
+The web design and programming courses are top-notch. I now run my own tech startup thanks to the foundation I built here.
+Preparing for KASNEB exams can be tough, but the flexible modules and exam-focused training at Gladpoint made it manageable and successful.
+Our curriculum is 70% practical, ensuring you graduate with job-ready skills.
+t be expensive. We offer the most competitive rates in Nairobi.
+We are a KNEC Exam Center and prepare students for KASNEB, ICM, and PITMAN.
+Choose from full-time, part-time, or evening classes to fit your busy schedule.
+Learn from industry veterans with years of professional and teaching experience.
+Train in fully-equipped computer labs and professional secretarial suites.
+and suggest they contact the office for specific fee structures.  If they ask for a course recommendation, ask about their interests and recommend one of our specific categories: Business, Accountancy, ICT, Languages, or Secretarial.
+max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 flex justify-between items-center
+flex items-center space-x-3 group cursor-pointer
+absolute bottom-0 left-0 w-0 h-0.5 bg-blue-600 transition-all duration-300 group-hover:w-full
+hidden lg:flex flex-col text-right group
+p-6 flex flex-col space-y-4 border-t border-slate-100
+pt-4 border-t border-slate-100 flex items-center justify-between
+relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden
+absolute top-0 left-0 w-full h-full -z-10 pointer-events-none
+absolute inset-0 bg-gradient-to-b from-slate-50/60 via-slate-50/20 to-slate-50/90
+max-w-7xl mx-auto px-4 sm:px-6 lg:px-8
+flex flex-col lg:flex-row items-center gap-12
+text-blue-600 underline decoration-blue-200 decoration-8 underline-offset-8
+text-lg lg:text-xl text-slate-600 mb-10 max-w-2xl mx-auto lg:mx-0 leading-relaxed
+Join the leading Business & IT institution of the 21st century. Affordable, quality training designed for your professional success.
+flex flex-wrap justify-center lg:justify-start gap-4
+mt-12 flex items-center justify-center lg:justify-start space-x-6 text-slate-500 text-sm
+relative z-10 rounded-3xl overflow-hidden shadow-2xl shadow-blue-200 transform lg:rotate-2
+absolute inset-0 bg-gradient-to-t from-blue-900/40 to-transparent
+absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl z-20 hidden md:block border border-blue-50
+w-8 h-8 rounded-full border-2 border-white
+The best decision for my career!
+absolute top-0 left-0 w-full h-1/2 bg-slate-50/50 -z-10
+grid lg:grid-cols-2 gap-16 lg:gap-24 items-start
+w-1.5 h-1.5 bg-blue-600 rounded-full animate-pulse
+p-8 bg-slate-50 rounded-2xl border border-slate-100 transition-all hover:bg-white hover:shadow-xl group
+w-12 h-12 bg-white rounded-xl flex items-center justify-center text-blue-600 shadow-sm mb-6 transition-transform group-hover:scale-110
+w-12 h-12 bg-white rounded-xl flex items-center justify-center text-indigo-600 shadow-sm mb-6 transition-transform group-hover:scale-110
+M15 12a3 3 0 11-6 0 3 3 0 016 0z
+M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z
+relative lg:sticky lg:top-32 animate-in fade-in slide-in-from-right-10 duration-1000
+absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent
+absolute bottom-8 left-8 right-8 bg-white/95 backdrop-blur-sm p-6 rounded-2xl border border-white/20 shadow-xl
+absolute -top-6 -right-6 w-32 h-32 bg-blue-600/5 rounded-full blur-2xl -z-10
+Built for Your Professional Success
+We understand the challenges of the modern job market. Our approach is designed to give you an edge over the competition.
+bg-white p-8 rounded-3xl border border-slate-100 shadow-sm transition-all hover:shadow-md
+w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center text-3xl mb-6
+Enroll today and join thousands of successful Gladpoint graduates.
+flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6
+Diverse courses designed to fit the modern job market and entrepreneurial landscape.
+text-4xl mb-6 transform group-hover:scale-110 transition-transform origin-left
+bg-slate-900 p-8 rounded-3xl text-white flex flex-col justify-center items-center text-center relative overflow-hidden group
+absolute inset-0 bg-blue-600 opacity-0 group-hover:opacity-10 transition-opacity
+Speak directly to our career advisors for a personalized course recommendation!
+max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative
+text-slate-600 italic leading-relaxed mb-8 flex-1
+Trusted by over 10,000+ graduates since 2012
+flex flex-wrap justify-center items-center gap-8 opacity-40 grayscale hover:grayscale-0 transition-all
+Have questions? Reach out to our dedicated support team through your preferred channel.
+w-14 h-14 bg-green-500/10 border border-green-500/20 rounded-2xl flex items-center justify-center text-green-500 text-2xl mr-6 group-hover:bg-green-500 group-hover:text-white transition-all
+w-14 h-14 bg-blue-500/10 border border-blue-500/20 rounded-2xl flex items-center justify-center text-blue-500 text-2xl mr-6 group-hover:bg-blue-600 group-hover:text-white transition-all
+w-14 h-14 bg-slate-700/50 border border-slate-700 rounded-2xl flex items-center justify-center text-white text-2xl mr-6 group-hover:bg-white group-hover:text-slate-900 transition-all
+mt-16 pt-8 border-t border-slate-800 relative z-10
+Tell us about your career goals...
+Usually responds within 2 hours
+grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16
+Stay updated with the latest news and intake dates.
+bg-slate-800 border-none rounded-lg px-4 py-2 text-sm focus:ring-2 focus:ring-blue-500 outline-none flex-1
+border-t border-slate-800 pt-10 flex flex-col md:flex-row justify-between items-center gap-6
+Gladpoint College of Business Studies. All rights reserved.
+How would you like to reach us?
+flex items-center gap-4 p-3 rounded-2xl bg-green-50 hover:bg-green-100 transition-colors group
+w-10 h-10 bg-green-500 rounded-xl flex items-center justify-center text-white text-xl group-hover:scale-110 transition-transform
+flex items-center gap-4 p-3 rounded-2xl bg-blue-50 hover:bg-blue-100 transition-colors group
+w-10 h-10 bg-blue-600 rounded-xl flex items-center justify-center text-white text-xl group-hover:scale-110 transition-transform
+flex items-center gap-4 p-3 rounded-2xl bg-slate-50 hover:bg-slate-100 transition-colors group
+w-10 h-10 bg-slate-800 rounded-xl flex items-center justify-center text-white text-xl group-hover:scale-110 transition-transform
+p-4 bg-slate-50 border-t border-slate-100 text-center
+w-8 h-8 fill-current relative z-10
+fromImageBytes must be a string
+model is required and must be a string
+multiSpeakerVoiceConfig is not supported in the live API.
+fileName parameter is not supported in Vertex AI.
+inlinedResponses parameter is not supported in Vertex AI.
+inlinedEmbedContentResponses parameter is not supported in Vertex AI.
+format parameter is not supported in Gemini API.
+gcsUri parameter is not supported in Gemini API.
+bigqueryUri parameter is not supported in Gemini API.
+inlinedRequests parameter is not supported in Vertex AI.
+displayName parameter is not supported in Gemini API.
+dest parameter is not supported in Gemini API.
+mimeType parameter is not supported in Gemini API.
+autoTruncate parameter is not supported in Gemini API.
+partialArgs parameter is not supported in Gemini API.
+willContinue parameter is not supported in Gemini API.
+routingConfig parameter is not supported in Gemini API.
+modelSelectionConfig parameter is not supported in Gemini API.
+labels parameter is not supported in Gemini API.
+audioTimestamp parameter is not supported in Gemini API.
+authConfig parameter is not supported in Gemini API.
+excludeDomains parameter is not supported in Gemini API.
+blockingConfidence parameter is not supported in Gemini API.
+outputMimeType parameter is not supported in Gemini API.
+outputCompressionQuality parameter is not supported in Gemini API.
+filter parameter is not supported in Gemini API.
+method parameter is not supported in Gemini API.
+retrieval parameter is not supported in Gemini API.
+enterpriseWebSearch parameter is not supported in Gemini API.
+Vertex AI does not support batches.createEmbeddings.
+Unsupported source for Vertex AI: No GCS or BigQuery URI found.
+kmsKeyName parameter is not supported in Gemini API.
+behavior parameter is not supported in Vertex AI.
+fileSearch parameter is not supported in Vertex AI.
+enableEnhancedCivicAnswers parameter is not supported in Vertex AI.
+explicitVadSignal parameter is not supported in Gemini API.
+transparent parameter is not supported in Gemini API.
+systemInstruction parameter is not supported in Gemini API.
+tools parameter is not supported in Gemini API.
+generationConfig parameter is not supported in Gemini API.
+outputGcsUri parameter is not supported in Gemini API.
+negativePrompt parameter is not supported in Gemini API.
+seed parameter is not supported in Gemini API.
+addWatermark parameter is not supported in Gemini API.
+enhancePrompt parameter is not supported in Gemini API.
+fps parameter is not supported in Gemini API.
+pubsubTopic parameter is not supported in Gemini API.
+generateAudio parameter is not supported in Gemini API.
+mask parameter is not supported in Gemini API.
+compressionQuality parameter is not supported in Gemini API.
+Request body should be empty for GET request, but got non empty request body
+Can not determine mimeType. Please provide mimeType in the config.
+includeExtraBodyToRequestInit: Original request body is not valid JSON. Skip applying extraBody to the request body.
+Live music is not supported for Vertex AI.
+Live music generation is experimental and may change in future versions.
+Weighted prompts must be set and contain at least one entry.
+The Live module does not support httpOptions at request-level in LiveConnectConfig yet. Please use the client-level httpOptions configuration instead.
+Warning: Ephemeral token support is experimental and may change in future versions.
+Tool response parameters are required.
+to true to disable AFC or leave
+Filtering tuned models list for Vertex AI is not currently supported
+Vertex AI does not support uploading files to a file search store.
+is not defined as a global, which is required for file uploads.
+Update to Node 20 LTS or newer, or set
+t be safely passed as a path parameter
+Cannot iterate over a consumed stream, use
+Attempted to iterate over a response with no body
+expected header name to be a string
+Could not resolve authentication method. Expected the apiKey to be set. Or for the
+headers to be explicitly omitted
+validationDataset parameter is not supported in Gemini API.
+description parameter is not supported in Gemini API.
+exportLastCheckpointOnly parameter is not supported in Gemini API.
+preTunedModelCheckpointId parameter is not supported in Gemini API.
+adapterSize parameter is not supported in Gemini API.
+beta parameter is not supported in Gemini API.
+batchSize parameter is not supported in Vertex AI.
+learningRate parameter is not supported in Vertex AI.
+vertexDatasetResource parameter is not supported in Gemini API.
+examples parameter is not supported in Vertex AI.
+Failed to upload file: Upload status is not finalized.
+File path is not supported in browser uploader.
+Ephemeral tokens are only supported by the live API.
+API key is missing. Please provide a valid API key.
+t generate a response. Please try contacting our support line.
+Something went wrong. Please check your internet connection or contact the college directly.
+Hello! I am the Gladpoint AI Assistant. How can I help you today? I can tell you about our courses, location, or help you choose the right program.
+m having trouble connecting right now.
+p-4 bg-blue-600 text-white flex justify-between items-center shadow-md
+w-8 h-8 bg-white/20 rounded-full flex items-center justify-center text-xl
+w-2 h-2 bg-green-400 rounded-full animate-pulse
+flex-1 overflow-y-auto p-4 space-y-4 bg-slate-50
+bg-white text-slate-800 border border-slate-100 rounded-tl-none
+bg-white px-4 py-2.5 rounded-2xl rounded-tl-none border border-slate-100 shadow-sm flex space-x-1
+w-1.5 h-1.5 bg-slate-300 rounded-full animate-bounce
+p-4 bg-white border-t border-slate-100 flex gap-2
+flex-1 bg-slate-50 border border-slate-200 rounded-xl px-4 py-2 text-sm focus:ring-2 focus:ring-blue-500 outline-none transition-all
+M2.01 21L23 12 2.01 3 2 10l15 2-15 2z
+bg-slate-900 py-24 text-white overflow-hidden relative
+max-w-4xl mx-auto px-4 relative z-10 text-center
+Empowering the next generation of business leaders through excellence, integrity, and practical innovation.
+w-24 h-1 bg-blue-500 mx-auto rounded-full mb-6
+Could not find root element to mount to
